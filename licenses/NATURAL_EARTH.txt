@@ -1,0 +1,8 @@
+Natural Earth - Admin 0 Countries (1:50m), version 5.1.2
+https://www.naturalearthdata.com/  |  https://github.com/nvkelso/natural-earth-vector
+
+All versions of Natural Earth raster and vector map data are in the public domain.
+No permission is needed to use it. Rush of Power credits Natural Earth as a courtesy.
+
+Used for: country borders, names, regions, and 2019 population/GDP estimates
+(converted by tools/build_map.py into game/data/world.json).

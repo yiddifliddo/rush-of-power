@@ -1,0 +1,2589 @@
+{
+  "as_of": "2026-01-01",
+  "leaders": {
+    "AFG": {
+      "head_of_state": {
+        "title": "Supreme Leader",
+        "name": "Hibatullah Akhundzada",
+        "parody": "Hibatullah Akhondzada"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Mohammad Hasan Akhund",
+        "parody": "Mohammad Hasan Akhond"
+      },
+      "confidence": "high",
+      "note": "Taliban government; recognised by very few states."
+    },
+    "ALB": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Bajram Begaj",
+        "parody": "Bajram Bekaj"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Edi Rama",
+        "parody": "Edi Ramaj"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "DZA": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Abdelmadjid Tebboune",
+        "parody": "Abdelmadjid Tebbouche"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Sifi Ghrieb",
+        "parody": "Sifo Ghrieb"
+      },
+      "confidence": "high",
+      "note": "Ghrieb acting PM from 28 Aug 2025, confirmed 14 Sep 2025."
+    },
+    "AND": {
+      "head_of_state": {
+        "title": "Co-Princes",
+        "name": "Emmanuel Macron and Josep-Lluís Serrano Pentinat",
+        "parody": "Emmanuel Macaron and Josep-Lluís Serrano Pentinet"
+      },
+      "head_of_government": {
+        "title": "Head of Government",
+        "name": "Xavier Espot Zamora",
+        "parody": "Xavier Esport Zamora"
+      },
+      "confidence": "high",
+      "note": "Two co-princes: the French President and the Bishop of Urgell (Serrano Pentinat since 31 May 2025)."
+    },
+    "AGO": {
+      "head_of_state": {
+        "title": "President",
+        "name": "João Lourenço",
+        "parody": "João Laurenço"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "ATG": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Charles III",
+        "parody": "Charly III"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Gaston Browne",
+        "parody": "Gaston Brawne"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "ARG": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Javier Milei",
+        "parody": "Javier Mileo"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "ARM": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Vahagn Khachaturyan",
+        "parody": "Vahagn Khachadurian"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Nikol Pashinyan",
+        "parody": "Nikol Pashinyants"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "AUS": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Charles III",
+        "parody": "Charly III"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Anthony Albanese",
+        "parody": "Anthony Albanesi"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "AUT": {
+      "head_of_state": {
+        "title": "Federal President",
+        "name": "Alexander Van der Bellen",
+        "parody": "Alexander Van der Pellen"
+      },
+      "head_of_government": {
+        "title": "Chancellor",
+        "name": "Christian Stocker",
+        "parody": "Christian Stockner"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "AZE": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Ilham Aliyev",
+        "parody": "Ilhan Aliyev"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Ali Asadov",
+        "parody": "Ali Asadli"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "BHS": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Charles III",
+        "parody": "Charly III"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Philip Davis",
+        "parody": "Philip Davin"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "BHR": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Hamad bin Isa Al Khalifa",
+        "parody": "Hammad bin Isa Al Khalifa"
+      },
+      "head_of_government": {
+        "title": "Crown Prince and Prime Minister",
+        "name": "Salman bin Hamad Al Khalifa",
+        "parody": "Selman bin Hammad Al Khalifa"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "BGD": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Mohammed Shahabuddin",
+        "parody": "Mohammed Shehabuddin"
+      },
+      "head_of_government": {
+        "title": "Chief Adviser",
+        "name": "Muhammad Yunus",
+        "parody": "Muhammad Younus"
+      },
+      "confidence": "high",
+      "note": "Interim government since Aug 2024; general election scheduled Feb 2026."
+    },
+    "BRB": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Jeffrey Bostic",
+        "parody": "Jeffrey Bostock"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Mia Mottley",
+        "parody": "Mia Mattley"
+      },
+      "confidence": "high",
+      "note": "Bostic sworn in 30 Nov 2025, succeeding Sandra Mason."
+    },
+    "BLR": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Alexander Lukashenko",
+        "parody": "Alexander Lukoshenko"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Alexander Turchin",
+        "parody": "Alexander Turchan"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "BEL": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Philippe",
+        "parody": "Filippe"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Bart De Wever",
+        "parody": "Bart De Weber"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "BLZ": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Charles III",
+        "parody": "Charly III"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Johnny Briceño",
+        "parody": "Johnny Briseño"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "BEN": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Patrice Talon",
+        "parody": "Patrice Tallon"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": "Coup attempt foiled 7 Dec 2025; presidential election due Apr 2026."
+    },
+    "BTN": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Jigme Khesar Namgyel Wangchuck",
+        "parody": "Jigme Kesar Namgyel Wangchuck"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Tshering Tobgay",
+        "parody": "Tshering Tobgye"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "BOL": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Rodrigo Paz Pereira",
+        "parody": "Rodrigo Paz Pereyra"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": "Took office 8 Nov 2025."
+    },
+    "BIH": {
+      "head_of_state": {
+        "title": "Chairman of the Presidency",
+        "name": "Željko Komšić",
+        "parody": "Željko Kumšić"
+      },
+      "head_of_government": {
+        "title": "Chair of the Council of Ministers",
+        "name": "Borjana Krišto",
+        "parody": "Borjanka Krišto"
+      },
+      "confidence": "high",
+      "note": "Three-member collective presidency with 8-month rotating chair; Komšić chaired 16 Jul 2025 to 16 Mar 2026. Other members: Denis Bećirović, Željka Cvijanović."
+    },
+    "BWA": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Duma Boko",
+        "parody": "Duma Bokwe"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "BRA": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Luiz Inácio Lula da Silva",
+        "parody": "Luiz Inácio Lula da Sylva"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "BRN": {
+      "head_of_state": {
+        "title": "Sultan",
+        "name": "Hassanal Bolkiah",
+        "parody": "Hassanal Bolkiyah"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": "Sultan is also Prime Minister."
+    },
+    "BGR": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Rumen Radev",
+        "parody": "Rumen Radov"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Rosen Zhelyazkov",
+        "parody": "Rosen Zhelezkov"
+      },
+      "confidence": "high",
+      "note": "Zhelyazkov's government resigned 11 Dec 2025 after mass protests and stayed on pending a new or caretaker cabinet."
+    },
+    "BFA": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Ibrahim Traoré",
+        "parody": "Ibrahim Trahoré"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Rimtalba Jean Emmanuel Ouédraogo",
+        "parody": "Rimtalba Jean Emmanuel Ouédrago"
+      },
+      "confidence": "high",
+      "note": "Military-led transition."
+    },
+    "BDI": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Évariste Ndayishimiye",
+        "parody": "Évaristo Ndayishimiye"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Nestor Ntahontuye",
+        "parody": "Nestore Ntahontuye"
+      },
+      "confidence": "high",
+      "note": "Ntahontuye PM since 5 Aug 2025."
+    },
+    "CPV": {
+      "head_of_state": {
+        "title": "President",
+        "name": "José Maria Neves",
+        "parody": "José Maria Nevis"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Ulisses Correia e Silva",
+        "parody": "Ulisses Correio e Silva"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "KHM": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Norodom Sihamoni",
+        "parody": "Norodom Sihamony"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Hun Manet",
+        "parody": "Hun Maneth"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "CMR": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Paul Biya",
+        "parody": "Paul Bilya"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Joseph Dion Ngute",
+        "parody": "Joseph Dionne Ngute"
+      },
+      "confidence": "high",
+      "note": "Biya re-elected Oct 2025 (result contested by opposition); sworn in 6 Nov 2025."
+    },
+    "CAN": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Charles III",
+        "parody": "Charly III"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Mark Carney",
+        "parody": "Marc Carney"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "CAF": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Faustin-Archange Touadéra",
+        "parody": "Faustin-Archange Tuadéra"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Félix Moloua",
+        "parody": "Félix Molouwa"
+      },
+      "confidence": "high",
+      "note": "General election held 28 Dec 2025; results still pending on 1 Jan 2026."
+    },
+    "TCD": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Mahamat Idriss Déby Itno",
+        "parody": "Mahamat Idriss Débi Itno"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Allamaye Halina",
+        "parody": "Allamaye Haline"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "CHL": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Gabriel Boric",
+        "parody": "Gabriel Borich"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": "José Antonio Kast won the Dec 2025 runoff; takes office 11 Mar 2026."
+    },
+    "CHN": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Xi Jinping",
+        "parody": "Xu Jinpeng"
+      },
+      "head_of_government": {
+        "title": "Premier",
+        "name": "Li Qiang",
+        "parody": "Li Qiyang"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "COL": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Gustavo Petro",
+        "parody": "Gustavo Petri"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "COM": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Azali Assoumani",
+        "parody": "Azali Assumani"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "COG": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Denis Sassou Nguesso",
+        "parody": "Denis Sasso Nguesso"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Anatole Collinet Makosso",
+        "parody": "Anatole Colinet Makosso"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "CRI": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Rodrigo Chaves Robles",
+        "parody": "Rodrigo Chaves Nobles"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": "Election Feb 2026; successor takes office May 2026."
+    },
+    "HRV": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Zoran Milanović",
+        "parody": "Zoran Milenović"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Andrej Plenković",
+        "parody": "Andrej Planković"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "CUB": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Miguel Díaz-Canel",
+        "parody": "Miguel Díaz-Canal"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Manuel Marrero Cruz",
+        "parody": "Manuel Marreiro Cruz"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "CYP": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Nikos Christodoulides",
+        "parody": "Nikos Christodoulidis"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "CZE": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Petr Pavel",
+        "parody": "Petr Pavol"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Andrej Babiš",
+        "parody": "Andrej Babić"
+      },
+      "confidence": "high",
+      "note": "Babiš appointed PM 9 Dec 2025."
+    },
+    "CIV": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Alassane Ouattara",
+        "parody": "Alassane Ouattera"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Robert Beugré Mambé",
+        "parody": "Robert Beugret Mambé"
+      },
+      "confidence": "high",
+      "note": "Ouattara re-elected Oct 2025; Mambé reappointed Jan 2026 after the Dec 2025 legislative elections."
+    },
+    "COD": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Félix Tshisekedi",
+        "parody": "Félix Chisekedi"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Judith Suminwa",
+        "parody": "Judith Sumunwa"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "DNK": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Frederik X",
+        "parody": "Fredrik X"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Mette Frederiksen",
+        "parody": "Mette Frederikson"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "DJI": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Ismaïl Omar Guelleh",
+        "parody": "Ismaïl Omar Gueleh"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Abdoulkader Kamil Mohamed",
+        "parody": "Abdoulkader Kamel Mohamed"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "DMA": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Sylvanie Burton",
+        "parody": "Sylvanie Barton"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Roosevelt Skerrit",
+        "parody": "Roosevelt Skerrett"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "DOM": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Luis Abinader",
+        "parody": "Luis Avinader"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "ECU": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Daniel Noboa",
+        "parody": "Daniel Novoa"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "EGY": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Abdel Fattah el-Sisi",
+        "parody": "Abdel Fattah el-Sesi"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Mostafa Madbouly",
+        "parody": "Mostafa Madbouli"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "SLV": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Nayib Bukele",
+        "parody": "Nayib Buquele"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "GNQ": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Teodoro Obiang Nguema Mbasogo",
+        "parody": "Teodoro Obiong Nguema Mbasogo"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Manuel Osa Nsue Nsua",
+        "parody": "Manuel Oza Nsue Nsua"
+      },
+      "confidence": "high",
+      "note": "Osa Nsue PM since Aug 2024."
+    },
+    "ERI": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Isaias Afwerki",
+        "parody": "Isaias Afwerky"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "EST": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Alar Karis",
+        "parody": "Alar Kariis"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Kristen Michal",
+        "parody": "Kristen Mihhal"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "ETH": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Taye Atske Selassie",
+        "parody": "Taye Atskie Selassie"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Abiy Ahmed",
+        "parody": "Abey Ahmed"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "FJI": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Ratu Naiqama Lalabalavu",
+        "parody": "Ratu Naiqama Lalabalawu"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Sitiveni Rabuka",
+        "parody": "Sitiveni Ravuka"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "FIN": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Alexander Stubb",
+        "parody": "Alexander Stubbe"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Petteri Orpo",
+        "parody": "Peteri Orpo"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "FRA": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Emmanuel Macron",
+        "parody": "Emmanuel Macaron"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Sébastien Lecornu",
+        "parody": "Sébastien Lecornet"
+      },
+      "confidence": "high",
+      "note": "Lecornu appointed Sep 2025, resigned and was reappointed 10 Oct 2025."
+    },
+    "GAB": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Brice Clotaire Oligui Nguema",
+        "parody": "Brice Clotaire Olegui Nguema"
+      },
+      "head_of_government": null,
+      "confidence": "medium",
+      "note": "The 2024 constitution abolished the PM post; the President heads the government, with a Vice-President of the Government coordinating the cabinet (that post changed hands around Nov 2025 to Jan 2026)."
+    },
+    "GMB": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Adama Barrow",
+        "parody": "Adama Barlow"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "GEO": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Mikheil Kavelashvili",
+        "parody": "Mikheil Kavelishvili"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Irakli Kobakhidze",
+        "parody": "Irakli Kobakhadze"
+      },
+      "confidence": "high",
+      "note": "Kavelashvili's legitimacy is contested by the opposition and by former president Salome Zourabichvili."
+    },
+    "DEU": {
+      "head_of_state": {
+        "title": "Federal President",
+        "name": "Frank-Walter Steinmeier",
+        "parody": "Frank-Walter Steinmaier"
+      },
+      "head_of_government": {
+        "title": "Chancellor",
+        "name": "Friedrich Merz",
+        "parody": "Friedrich März"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "GHA": {
+      "head_of_state": {
+        "title": "President",
+        "name": "John Mahama",
+        "parody": "John Mahamah"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "GRC": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Konstantinos Tasoulas",
+        "parody": "Konstantinos Tasoulis"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Kyriakos Mitsotakis",
+        "parody": "Kyriakos Mitsodakis"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "GRD": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Charles III",
+        "parody": "Charly III"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Dickon Mitchell",
+        "parody": "Dickon Mitchel"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "GTM": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Bernardo Arévalo",
+        "parody": "Bernardo Arébalo"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "GIN": {
+      "head_of_state": {
+        "title": "President of the Transition",
+        "name": "Mamady Doumbouya",
+        "parody": "Mamady Doumbouye"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Amadou Oury Bah",
+        "parody": "Amadou Ouri Bah"
+      },
+      "confidence": "high",
+      "note": "Doumbouya won the 28 Dec 2025 presidential election; still transitional president on 1 Jan, inaugurated later in Jan 2026."
+    },
+    "GNB": {
+      "head_of_state": {
+        "title": "Transitional President",
+        "name": "Horta Inta-A",
+        "parody": "Horto Inta-A"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Ilídio Vieira Té",
+        "parody": "Ilídio Vieyra Té"
+      },
+      "confidence": "medium",
+      "note": "Military seized power 26-27 Nov 2025, ousting President Embaló. General Horta Inta-A (also spelled Horta N'Tam / Horta Inta-A Na Man) heads a one-year transition."
+    },
+    "GUY": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Irfaan Ali",
+        "parody": "Irfaan Aly"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Mark Phillips",
+        "parody": "Mark Phillipson"
+      },
+      "confidence": "high",
+      "note": "Ali began second term 7 Sep 2025."
+    },
+    "HTI": {
+      "head_of_state": {
+        "title": "President of the Transitional Presidential Council",
+        "name": "Laurent Saint-Cyr",
+        "parody": "Laurant Saint-Cyr"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Alix Didier Fils-Aimé",
+        "parody": "Alix Didier Fils-Aymé"
+      },
+      "confidence": "high",
+      "note": "Collective transitional presidency (mandate ended 7 Feb 2026); Saint-Cyr its president since 7 Aug 2025."
+    },
+    "HND": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Xiomara Castro",
+        "parody": "Xiomara Kastro"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": "Nasry Asfura won the Nov 2025 election; inaugurated 27 Jan 2026."
+    },
+    "HUN": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Tamás Sulyok",
+        "parody": "Tamás Sulyak"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Viktor Orbán",
+        "parody": "Viktor Urbán"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "ISL": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Halla Tómasdóttir",
+        "parody": "Halla Thomasdóttir"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Kristrún Frostadóttir",
+        "parody": "Kristrún Frostidóttir"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "IND": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Droupadi Murmu",
+        "parody": "Droupadi Marmu"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Narendra Modi",
+        "parody": "Narendra Moti"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "IDN": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Prabowo Subianto",
+        "parody": "Prabowo Subiyanto"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "IRN": {
+      "head_of_state": {
+        "title": "Supreme Leader",
+        "name": "Ali Khamenei",
+        "parody": "Ali Khameneyi"
+      },
+      "head_of_government": {
+        "title": "President",
+        "name": "Masoud Pezeshkian",
+        "parody": "Masoud Pezeshkiyan"
+      },
+      "confidence": "high",
+      "note": "Roster as of 1 Jan 2026; later 2026 events not reflected."
+    },
+    "IRQ": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Abdul Latif Rashid",
+        "parody": "Abdul Latif Rasheed"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Mohammed Shia al-Sudani",
+        "parody": "Mohammed Shia al-Sudany"
+      },
+      "confidence": "high",
+      "note": "Caretaker government after the Nov 2025 parliamentary election."
+    },
+    "IRL": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Catherine Connolly",
+        "parody": "Catherine Connelly"
+      },
+      "head_of_government": {
+        "title": "Taoiseach",
+        "name": "Micheál Martin",
+        "parody": "Micheál Martyn"
+      },
+      "confidence": "high",
+      "note": "Connolly inaugurated 11 Nov 2025."
+    },
+    "ISR": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Isaac Herzog",
+        "parody": "Isaac Herzig"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Benjamin Netanyahu",
+        "parody": "Benjamin Natanyahu"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "ITA": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Sergio Mattarella",
+        "parody": "Sergio Matarella"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Giorgia Meloni",
+        "parody": "Giorgia Melani"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "JAM": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Charles III",
+        "parody": "Charly III"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Andrew Holness",
+        "parody": "Andrew Hollness"
+      },
+      "confidence": "high",
+      "note": "Holness re-elected Sep 2025."
+    },
+    "JPN": {
+      "head_of_state": {
+        "title": "Emperor",
+        "name": "Naruhito",
+        "parody": "Narohito"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Sanae Takaichi",
+        "parody": "Sanae Takaishi"
+      },
+      "confidence": "high",
+      "note": "Takaichi PM since 21 Oct 2025."
+    },
+    "JOR": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Abdullah II",
+        "parody": "Abdallah II"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Jafar Hassan",
+        "parody": "Jaafar Hassan"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "KAZ": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Kassym-Jomart Tokayev",
+        "parody": "Kassym-Jomart Tokhayev"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Olzhas Bektenov",
+        "parody": "Olzhas Bektanov"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "KEN": {
+      "head_of_state": {
+        "title": "President",
+        "name": "William Ruto",
+        "parody": "William Rutto"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "KIR": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Taneti Maamau",
+        "parody": "Taneti Maamao"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "KOS": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Vjosa Osmani",
+        "parody": "Vjosa Osmanaj"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Albin Kurti",
+        "parody": "Albin Korti"
+      },
+      "confidence": "high",
+      "note": "Kurti acting PM after the Feb 2025 election deadlock; snap election held 28 Dec 2025. Limited recognition."
+    },
+    "KWT": {
+      "head_of_state": {
+        "title": "Emir",
+        "name": "Mishal Al-Ahmad Al-Jaber Al-Sabah",
+        "parody": "Meshal Al-Ahmad Al-Jaber Al-Sabah"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Ahmad Abdullah Al-Ahmad Al-Sabah",
+        "parody": "Ahmed Abdullah Al-Ahmad Al-Sabah"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "KGZ": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Sadyr Japarov",
+        "parody": "Sadyr Zhaparov"
+      },
+      "head_of_government": {
+        "title": "Chairman of the Cabinet of Ministers",
+        "name": "Adylbek Kasymaliev",
+        "parody": "Adilbek Kasymaliev"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "LAO": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Thongloun Sisoulith",
+        "parody": "Thonglun Sisoulith"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Sonexay Siphandone",
+        "parody": "Sonexay Siphandon"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "LVA": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Edgars Rinkēvičs",
+        "parody": "Edgars Rinkovičs"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Evika Siliņa",
+        "parody": "Evika Sīliņa"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "LBN": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Joseph Aoun",
+        "parody": "Joseph Aoune"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Nawaf Salam",
+        "parody": "Nawaf Salem"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "LSO": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Letsie III",
+        "parody": "Letsi III"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Sam Matekane",
+        "parody": "Sam Matikane"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "LBR": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Joseph Boakai",
+        "parody": "Joseph Boakay"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "LBY": {
+      "head_of_state": {
+        "title": "Chairman of the Presidential Council",
+        "name": "Mohamed al-Menfi",
+        "parody": "Mohamed al-Menfy"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Abdul Hamid Dbeibeh",
+        "parody": "Abdul Hamid Dbeiba"
+      },
+      "confidence": "medium",
+      "note": "Divided country: these are the UN-recognised Tripoli authorities (Government of National Unity). A rival eastern government under PM Osama Hammad is backed by Khalifa Haftar."
+    },
+    "LIE": {
+      "head_of_state": {
+        "title": "Prince",
+        "name": "Hans-Adam II",
+        "parody": "Hanz-Adam II"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Brigitte Haas",
+        "parody": "Brigitte Haus"
+      },
+      "confidence": "high",
+      "note": "Hereditary Prince Alois has exercised the prince's duties as regent since 2004."
+    },
+    "LTU": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Gitanas Nausėda",
+        "parody": "Gytanas Nausėda"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Inga Ruginienė",
+        "parody": "Inga Rugenienė"
+      },
+      "confidence": "high",
+      "note": "Ruginienė PM since Aug/Sep 2025."
+    },
+    "LUX": {
+      "head_of_state": {
+        "title": "Grand Duke",
+        "name": "Guillaume",
+        "parody": "Guilhaume"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Luc Frieden",
+        "parody": "Luc Friedan"
+      },
+      "confidence": "high",
+      "note": "Guillaume became Grand Duke on 3 Oct 2025."
+    },
+    "MDG": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Michael Randrianirina",
+        "parody": "Michael Randrianarina"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Herintsalama Rajaonarivelo",
+        "parody": "Herintsalama Rajaonarivello"
+      },
+      "confidence": "high",
+      "note": "Colonel Randrianirina took power in Oct 2025 after President Rajoelina fled; sworn in 17 Oct 2025. PM appointed 20 Oct 2025."
+    },
+    "MWI": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Peter Mutharika",
+        "parody": "Peter Mutharica"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": "Mutharika returned to office 4 Oct 2025."
+    },
+    "MYS": {
+      "head_of_state": {
+        "title": "Yang di-Pertuan Agong (King)",
+        "name": "Sultan Ibrahim",
+        "parody": "Sultan Ibrahim Iskander"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Anwar Ibrahim",
+        "parody": "Anuar Ibrahim"
+      },
+      "confidence": "high",
+      "note": "Rotating federal monarchy; Sultan Ibrahim of Johor (full name Ibrahim Iskandar)."
+    },
+    "MDV": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Mohamed Muizzu",
+        "parody": "Mohamed Muizu"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "MLI": {
+      "head_of_state": {
+        "title": "President of the Transition",
+        "name": "Assimi Goïta",
+        "parody": "Assimi Goyta"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Abdoulaye Maïga",
+        "parody": "Abdoulaye Maïgha"
+      },
+      "confidence": "high",
+      "note": "Military-led transition."
+    },
+    "MLT": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Myriam Spiteri Debono",
+        "parody": "Myriam Spiteri Debuono"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Robert Abela",
+        "parody": "Robert Abella"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "MHL": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Hilda Heine",
+        "parody": "Hilda Hayne"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "MRT": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Mohamed Ould Ghazouani",
+        "parody": "Mohamed Ould Ghazouany"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Mokhtar Ould Djay",
+        "parody": "Mokhtar Ould Djaï"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "MUS": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Dharam Gokhool",
+        "parody": "Dharam Gokhoul"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Navin Ramgoolam",
+        "parody": "Naveen Ramgoolam"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "MEX": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Claudia Sheinbaum",
+        "parody": "Claudia Scheinbaum"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "FSM": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Wesley Simina",
+        "parody": "Wesley Siminah"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "MDA": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Maia Sandu",
+        "parody": "Maia Sandou"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Alexandru Munteanu",
+        "parody": "Alexandru Muntean"
+      },
+      "confidence": "high",
+      "note": "Munteanu government sworn in 1 Nov 2025."
+    },
+    "MCO": {
+      "head_of_state": {
+        "title": "Sovereign Prince",
+        "name": "Albert II",
+        "parody": "Alberto II"
+      },
+      "head_of_government": {
+        "title": "Minister of State",
+        "name": "Christophe Mirmand",
+        "parody": "Christophe Mirmond"
+      },
+      "confidence": "high",
+      "note": "Mirmand Minister of State since 21 Jul 2025."
+    },
+    "MNG": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Ukhnaagiin Khürelsükh",
+        "parody": "Ukhnaagiin Khürelsüh"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Gombojavyn Zandanshatar",
+        "parody": "Gombojavyn Zandenshatar"
+      },
+      "confidence": "high",
+      "note": "Parliament's Oct 2025 dismissal vote was vetoed and ruled unconstitutional, so Zandanshatar stayed PM (he resigned in Mar 2026)."
+    },
+    "MNE": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Jakov Milatović",
+        "parody": "Jakov Milutović"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Milojko Spajić",
+        "parody": "Milojko Spasić"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "MAR": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Mohammed VI",
+        "parody": "M'hammed VI"
+      },
+      "head_of_government": {
+        "title": "Head of Government",
+        "name": "Aziz Akhannouch",
+        "parody": "Aziz Akhennouch"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "MOZ": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Daniel Chapo",
+        "parody": "Daniel Chappo"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Maria Benvinda Levy",
+        "parody": "Maria Bemvinda Levy"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "MMR": {
+      "head_of_state": {
+        "title": "Acting President",
+        "name": "Min Aung Hlaing",
+        "parody": "Min Aung Hlein"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Nyo Saw",
+        "parody": "Nyo Shaw"
+      },
+      "confidence": "medium",
+      "note": "Military-run: Senior General Min Aung Hlaing is acting president and chairman of the State Security and Peace Commission (since 31 Jul 2025). Nyo Saw is PM of the junta-formed Union Government. Staged elections began 28 Dec 2025. Opposition National Unity Government disputes legitimacy."
+    },
+    "CYN": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Tufan Erhürman",
+        "parody": "Tufan Erhurmen"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Ünal Üstel",
+        "parody": "Ünal Üstal"
+      },
+      "confidence": "high",
+      "note": "Recognised only by Turkey. Erhürman took office Oct 2025."
+    },
+    "NAM": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Netumbo Nandi-Ndaitwah",
+        "parody": "Netumbo Nandi-Ndaitwa"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Elijah Ngurare",
+        "parody": "Elijah Ngurari"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "NRU": {
+      "head_of_state": {
+        "title": "President",
+        "name": "David Adeang",
+        "parody": "David Adeong"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "NPL": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Ram Chandra Paudel",
+        "parody": "Ram Chandra Paudyel"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Sushila Karki",
+        "parody": "Sushila Karky"
+      },
+      "confidence": "high",
+      "note": "Interim PM since 12 Sep 2025 after the Gen Z protests; elections set for Mar 2026."
+    },
+    "NLD": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Willem-Alexander",
+        "parody": "Willem-Alexandre"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Dick Schoof",
+        "parody": "Dick Schoef"
+      },
+      "confidence": "high",
+      "note": "Caretaker cabinet after the Oct 2025 election; successor cabinet formed in 2026."
+    },
+    "NZL": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Charles III",
+        "parody": "Charly III"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Christopher Luxon",
+        "parody": "Christopher Luxton"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "NIC": {
+      "head_of_state": {
+        "title": "Co-Presidents",
+        "name": "Daniel Ortega and Rosario Murillo",
+        "parody": "Daniel Hortega and Rosario Morillo"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": "Co-presidency created by the 2025 constitutional reform."
+    },
+    "NER": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Abdourahamane Tchiani",
+        "parody": "Abdourahamane Tchiany"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Ali Lamine Zeine",
+        "parody": "Ali Lamine Zeyne"
+      },
+      "confidence": "high",
+      "note": "Military-led transition."
+    },
+    "NGA": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Bola Tinubu",
+        "parody": "Bola Tinubo"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "PRK": {
+      "head_of_state": {
+        "title": "President of the State Affairs",
+        "name": "Kim Jong Un",
+        "parody": "Kim Jong Eun"
+      },
+      "head_of_government": {
+        "title": "Premier",
+        "name": "Pak Thae-song",
+        "parody": "Pak Thae-sung"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "MKD": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Gordana Siljanovska-Davkova",
+        "parody": "Gordana Siljanovska-Davkovska"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Hristijan Mickoski",
+        "parody": "Hristijan Mickovski"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "NOR": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Harald V",
+        "parody": "Harold V"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Jonas Gahr Støre",
+        "parody": "Jonas Gahr Støle"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "OMN": {
+      "head_of_state": {
+        "title": "Sultan",
+        "name": "Haitham bin Tariq",
+        "parody": "Haytham bin Tariq"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": "Sultan is also Prime Minister."
+    },
+    "PAK": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Asif Ali Zardari",
+        "parody": "Asif Ali Zardani"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Shehbaz Sharif",
+        "parody": "Shehbaz Shariff"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "PLW": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Surangel Whipps Jr.",
+        "parody": "Surangel Phipps Jr."
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "PSX": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Mahmoud Abbas",
+        "parody": "Mahmoud Abbass"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Mohammad Mustafa",
+        "parody": "Mohammad Mostafa"
+      },
+      "confidence": "high",
+      "note": "Palestinian Authority; limited recognition. Gaza not under PA control."
+    },
+    "PAN": {
+      "head_of_state": {
+        "title": "President",
+        "name": "José Raúl Mulino",
+        "parody": "José Raúl Molino"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "PNG": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Charles III",
+        "parody": "Charly III"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "James Marape",
+        "parody": "James Marapa"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "PRY": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Santiago Peña",
+        "parody": "Santiago Peñate"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "PER": {
+      "head_of_state": {
+        "title": "President",
+        "name": "José Jerí",
+        "parody": "José Gerí"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Ernesto Álvarez Miranda",
+        "parody": "Ernesto Álbarez Miranda"
+      },
+      "confidence": "high",
+      "note": "Jerí succeeded Dina Boluarte on 10 Oct 2025; Álvarez President of the Council of Ministers from 14 Oct 2025."
+    },
+    "PHL": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Ferdinand Marcos Jr.",
+        "parody": "Ferdinand Markos Jr."
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "POL": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Karol Nawrocki",
+        "parody": "Karol Nowrocki"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Donald Tusk",
+        "parody": "Donald Tusek"
+      },
+      "confidence": "high",
+      "note": "Nawrocki took office 6 Aug 2025."
+    },
+    "PRT": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Marcelo Rebelo de Sousa",
+        "parody": "Marcelo Rebelo de Souza"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Luís Montenegro",
+        "parody": "Luiz Montenegro"
+      },
+      "confidence": "high",
+      "note": "Presidential election Jan/Feb 2026; successor inaugurated Mar 2026."
+    },
+    "QAT": {
+      "head_of_state": {
+        "title": "Emir",
+        "name": "Tamim bin Hamad Al Thani",
+        "parody": "Tameem bin Hamad Al Thani"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Mohammed bin Abdulrahman Al Thani",
+        "parody": "Mohammed bin Abdulrahman Al Thanni"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "ROU": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Nicușor Dan",
+        "parody": "Nicușor Dăn"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Ilie Bolojan",
+        "parody": "Ilie Bolojean"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "RUS": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Vladimir Putin",
+        "parody": "Vladimir Rutin"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Mikhail Mishustin",
+        "parody": "Mikhail Mishustov"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "RWA": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Paul Kagame",
+        "parody": "Paul Kagama"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Justin Nsengiyumva",
+        "parody": "Justino Nsengiyumva"
+      },
+      "confidence": "high",
+      "note": "Nsengiyumva PM since Jul 2025."
+    },
+    "SDS": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Salva Kiir Mayardit",
+        "parody": "Salva Kier Mayardit"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "LCA": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Charles III",
+        "parody": "Charly III"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Philip J. Pierre",
+        "parody": "Philip J. Pierré"
+      },
+      "confidence": "high",
+      "note": "Pierre re-elected 1 Dec 2025."
+    },
+    "WSM": {
+      "head_of_state": {
+        "title": "O le Ao o le Malo (Head of State)",
+        "name": "Tuimalealiʻifano Vaʻaletoʻa Sualauvi II",
+        "parody": "Tuimalealiʻifano Vaʻaletoʻa Sualauvi III"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Laʻauli Leuatea Schmidt",
+        "parody": "Laʻauli Leuatea Schmitt"
+      },
+      "confidence": "high",
+      "note": "Laʻauli PM since Sep 2025."
+    },
+    "SMR": {
+      "head_of_state": {
+        "title": "Captains Regent",
+        "name": "Matteo Rossi and Lorenzo Bugli",
+        "parody": "Matteo Rosso and Lorenzo Buglio"
+      },
+      "head_of_government": {
+        "title": "Secretary of State for Foreign and Political Affairs",
+        "name": "Luca Beccari",
+        "parody": "Luca Beccaro"
+      },
+      "confidence": "high",
+      "note": "Two Captains Regent serve six-month terms (1 Oct 2025 to 1 Apr 2026). The Secretary of State for Foreign Affairs is the de facto head of government."
+    },
+    "SAU": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Salman bin Abdulaziz Al Saud",
+        "parody": "Selman bin Abdulaziz Al Saud"
+      },
+      "head_of_government": {
+        "title": "Crown Prince and Prime Minister",
+        "name": "Mohammed bin Salman",
+        "parody": "Mohammed bin Selman"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "SEN": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Bassirou Diomaye Faye",
+        "parody": "Bassirou Diomaye Fay"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Ousmane Sonko",
+        "parody": "Ousmane Sonkho"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "SRB": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Aleksandar Vučić",
+        "parody": "Aleksandar Vučin"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Đuro Macut",
+        "parody": "Đuro Mačut"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "SYC": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Patrick Herminie",
+        "parody": "Patrick Herminé"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": "Herminie took office Oct 2025."
+    },
+    "SLE": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Julius Maada Bio",
+        "parody": "Julius Mada Bio"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "SGP": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Tharman Shanmugaratnam",
+        "parody": "Tarman Shanmugaratnam"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Lawrence Wong",
+        "parody": "Lawrance Wong"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "SVK": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Peter Pellegrini",
+        "parody": "Peter Pelligrini"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Robert Fico",
+        "parody": "Robert Fičo"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "SVN": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Nataša Pirc Musar",
+        "parody": "Nataša Pirc Muzar"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Robert Golob",
+        "parody": "Robert Gollob"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "SLB": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Charles III",
+        "parody": "Charly III"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Jeremiah Manele",
+        "parody": "Jeremiah Manelle"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "SOM": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Hassan Sheikh Mohamud",
+        "parody": "Hassan Sheikh Mohamoud"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Hamza Abdi Barre",
+        "parody": "Hamza Abdi Barreh"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "SOL": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Abdirahman Mohamed Abdullahi \"Irro\"",
+        "parody": "Abdirahman Mohamed Abdullahi \"Iro\""
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": "Unrecognised; Irro took office Dec 2024."
+    },
+    "ZAF": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Cyril Ramaphosa",
+        "parody": "Cyril Ramafosa"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "KOR": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Lee Jae-myung",
+        "parody": "Yi Jae-myung"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Kim Min-seok",
+        "parody": "Gim Min-seok"
+      },
+      "confidence": "high",
+      "note": "Lee took office 4 Jun 2025."
+    },
+    "ESP": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Felipe VI",
+        "parody": "Phelipe VI"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Pedro Sánchez",
+        "parody": "Pedro Sanchís"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "LKA": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Anura Kumara Dissanayake",
+        "parody": "Anura Kumara Dissanayaka"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Harini Amarasuriya",
+        "parody": "Harini Amarasooriya"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "KNA": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Charles III",
+        "parody": "Charly III"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Terrance Drew",
+        "parody": "Terrance Drue"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "VCT": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Charles III",
+        "parody": "Charly III"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Godwin Friday",
+        "parody": "Godwin Fryday"
+      },
+      "confidence": "high",
+      "note": "Friday took office 28 Nov 2025, ending Ralph Gonsalves' 24 years in power."
+    },
+    "SDN": {
+      "head_of_state": {
+        "title": "Chairman of the Transitional Sovereignty Council",
+        "name": "Abdel Fattah al-Burhan",
+        "parody": "Abdel Fattah al-Borhan"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Kamil Idris",
+        "parody": "Kamel Idris"
+      },
+      "confidence": "medium",
+      "note": "Civil war: the RSF runs a rival, unrecognised parallel government (presidential council led by Mohamed Hamdan Dagalo)."
+    },
+    "SUR": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Jennifer Geerlings-Simons",
+        "parody": "Jennifer Gerlings-Simons"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": "Took office Jul 2025."
+    },
+    "SWE": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Carl XVI Gustaf",
+        "parody": "Karl XVI Gustaf"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Ulf Kristersson",
+        "parody": "Ulf Kristensson"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "CHE": {
+      "head_of_state": {
+        "title": "President of the Swiss Confederation",
+        "name": "Guy Parmelin",
+        "parody": "Guy Permelin"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": "Annually rotating presidency (2026 holder); the seven-member Federal Council collectively heads the government."
+    },
+    "SYR": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Ahmed al-Sharaa",
+        "parody": "Ahmed al-Charaa"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": "Transitional government; no prime minister post."
+    },
+    "STP": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Carlos Vila Nova",
+        "parody": "Carlos Villa Nova"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Américo Ramos",
+        "parody": "Américo Ramoz"
+      },
+      "confidence": "high",
+      "note": "Ramos PM since Jan 2025."
+    },
+    "TWN": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Lai Ching-te",
+        "parody": "Lai Ching-de"
+      },
+      "head_of_government": {
+        "title": "Premier",
+        "name": "Cho Jung-tai",
+        "parody": "Cho Jung-dai"
+      },
+      "confidence": "high",
+      "note": "Limited recognition."
+    },
+    "TJK": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Emomali Rahmon",
+        "parody": "Emomali Rakhmon"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Kokhir Rasulzoda",
+        "parody": "Kokhir Rasulzade"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "TZA": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Samia Suluhu Hassan",
+        "parody": "Samia Suluhu Hasani"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Mwigulu Nchemba",
+        "parody": "Mwigulu Nchembe"
+      },
+      "confidence": "high",
+      "note": "Samia re-elected in the disputed Oct 2025 election; Nchemba PM since 13 Nov 2025."
+    },
+    "THA": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Maha Vajiralongkorn (Rama X)",
+        "parody": "Maha Vajiralongkon (Rama X)"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Anutin Charnvirakul",
+        "parody": "Anutin Charnvirakun"
+      },
+      "confidence": "high",
+      "note": "Anutin PM since Sep 2025; parliament dissolved Dec 2025, caretaker until the 2026 election."
+    },
+    "TLS": {
+      "head_of_state": {
+        "title": "President",
+        "name": "José Ramos-Horta",
+        "parody": "José Ramos-Horto"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Xanana Gusmão",
+        "parody": "Xanana Guzmão"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "TGO": {
+      "head_of_state": {
+        "title": "President of the Republic",
+        "name": "Jean-Lucien Savi de Tové",
+        "parody": "Jean-Lucien Savy de Tové"
+      },
+      "head_of_government": {
+        "title": "President of the Council of Ministers",
+        "name": "Faure Gnassingbé",
+        "parody": "Faure Gnassimbé"
+      },
+      "confidence": "high",
+      "note": "Under the 2024 constitution the President of the Council of Ministers (Gnassingbé) holds executive power; the President of the Republic is ceremonial."
+    },
+    "TON": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Tupou VI",
+        "parody": "Tupau VI"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Fatafehi Fakafānua",
+        "parody": "Fatafehi Fakafenua"
+      },
+      "confidence": "high",
+      "note": "Lord Fakafānua elected PM 15 Dec 2025, appointed 18 Dec 2025."
+    },
+    "TTO": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Christine Kangaloo",
+        "parody": "Christine Kangaloe"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Kamla Persad-Bissessar",
+        "parody": "Kamla Persaud-Bissessar"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "TUN": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Kais Saied",
+        "parody": "Qais Saied"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Sara Zaafrani Zenzri",
+        "parody": "Sara Zaafrani Zenzeri"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "TUR": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Recep Tayyip Erdoğan",
+        "parody": "Recep Tayyip Erdoğdu"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "TKM": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Serdar Berdimuhamedow",
+        "parody": "Serder Berdimuhamedow"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": "Former president Gurbanguly Berdimuhamedow remains highly influential as chairman of the Halk Maslahaty."
+    },
+    "TUV": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Charles III",
+        "parody": "Charly III"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Feleti Teo",
+        "parody": "Feleti Teho"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "UGA": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Yoweri Museveni",
+        "parody": "Yoweri Musevini"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Robinah Nabbanja",
+        "parody": "Robinah Nabbanji"
+      },
+      "confidence": "high",
+      "note": "General election 15 Jan 2026."
+    },
+    "UKR": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Volodymyr Zelenskyy",
+        "parody": "Volodymyr Zelinskyy"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Yulia Svyrydenko",
+        "parody": "Yulia Svyridenko"
+      },
+      "confidence": "high",
+      "note": "Svyrydenko PM since Jul 2025."
+    },
+    "ARE": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Mohamed bin Zayed Al Nahyan",
+        "parody": "Mohamed bin Zayid Al Nahyan"
+      },
+      "head_of_government": {
+        "title": "Vice President and Prime Minister",
+        "name": "Mohammed bin Rashid Al Maktoum",
+        "parody": "Mohammed bin Rasheed Al Maktoum"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "GBR": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Charles III",
+        "parody": "Charly III"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Keir Starmer",
+        "parody": "Keir Stormer"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "USA": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Donald Trump",
+        "parody": "Ronald Klump"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "URY": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Yamandú Orsi",
+        "parody": "Yamandú Orsini"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "UZB": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Shavkat Mirziyoyev",
+        "parody": "Shavkat Mirziyayev"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Abdulla Aripov",
+        "parody": "Abdulla Arifov"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "VUT": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Nikenike Vurobaravu",
+        "parody": "Nikenike Vurobarava"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Jotham Napat",
+        "parody": "Jotham Napatt"
+      },
+      "confidence": "high",
+      "note": ""
+    },
+    "VAT": {
+      "head_of_state": {
+        "title": "Pope",
+        "name": "Leo XIV",
+        "parody": "Leo XV"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": "Robert Francis Prevost, pope since 8 May 2025; absolute monarch (the Governorate's president runs day-to-day administration)."
+    },
+    "VEN": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Nicolás Maduro",
+        "parody": "Nicolás Madurro"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": "Legitimacy of the 2024 re-election widely disputed (opposition says Edmundo González won). Roster is as of 1 Jan 2026, before the reported 3 Jan 2026 US operation."
+    },
+    "VNM": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Lương Cường",
+        "parody": "Lương Kường"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Phạm Minh Chính",
+        "parody": "Fạm Minh Chính"
+      },
+      "confidence": "high",
+      "note": "Real power is also held by Communist Party General Secretary Tô Lâm."
+    },
+    "SAH": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Brahim Ghali",
+        "parody": "Brahim Ghaly"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Bouchraya Hammoudi Bayoun",
+        "parody": "Bouchraya Hammoudi Bayoune"
+      },
+      "confidence": "medium",
+      "note": "Sahrawi Arab Democratic Republic (Polisario Front), a government in exile with limited recognition; most of the territory is administered by Morocco."
+    },
+    "YEM": {
+      "head_of_state": {
+        "title": "Chairman of the Presidential Leadership Council",
+        "name": "Rashad al-Alimi",
+        "parody": "Rashad al-Alimy"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Salem Saleh bin Braik",
+        "parody": "Salem Saleh bin Brayk"
+      },
+      "confidence": "medium",
+      "note": "Internationally recognised government (bin Braik PM since May 2025). Rival Houthi authorities in Sanaa: Supreme Political Council head Mahdi al-Mashat, PM Mohammed Miftah (from Aug 2025). The STC also seized much of the south in Dec 2025."
+    },
+    "ZMB": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Hakainde Hichilema",
+        "parody": "Hakainde Hichelema"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "ZWE": {
+      "head_of_state": {
+        "title": "President",
+        "name": "Emmerson Mnangagwa",
+        "parody": "Emmerson Mnangagwe"
+      },
+      "head_of_government": null,
+      "confidence": "high",
+      "note": ""
+    },
+    "SWZ": {
+      "head_of_state": {
+        "title": "King",
+        "name": "Mswati III",
+        "parody": "Mswathi III"
+      },
+      "head_of_government": {
+        "title": "Prime Minister",
+        "name": "Russell Dlamini",
+        "parody": "Russell Dhlamini"
+      },
+      "confidence": "high",
+      "note": ""
+    }
+  }
+}

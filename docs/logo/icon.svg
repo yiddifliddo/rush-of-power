@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><clipPath id="r"><rect width="512" height="512" rx="96"/></clipPath><g clip-path="url(#r)"><rect width="512" height="512" rx="96" fill="#efe4c8"/>
+<path d="M70,470 L-776,162 L-746,90 Z" fill="#b3261e" opacity="0.13"/>
+<path d="M70,470 L-709,20 L-667,-46 Z" fill="#b3261e" opacity="0.13"/>
+<path d="M70,470 L-619,-109 L-566,-166 Z" fill="#b3261e" opacity="0.13"/>
+<path d="M70,470 L-509,-219 L-446,-267 Z" fill="#b3261e" opacity="0.13"/>
+<path d="M70,470 L-380,-309 L-310,-346 Z" fill="#b3261e" opacity="0.13"/>
+<path d="M70,470 L-238,-376 L-163,-399 Z" fill="#b3261e" opacity="0.13"/>
+<path d="M70,470 L-86,-416 L-8,-427 Z" fill="#b3261e" opacity="0.13"/>
+<path d="M70,470 L70,-430 L148,-427 Z" fill="#b3261e" opacity="0.13"/>
+<path d="M70,470 L226,-416 L303,-399 Z" fill="#b3261e" opacity="0.13"/>
+<path d="M70,470 L378,-376 L450,-346 Z" fill="#b3261e" opacity="0.13"/>
+<path d="M70,470 L520,-309 L586,-267 Z" fill="#b3261e" opacity="0.13"/>
+<path d="M70,470 L649,-219 L706,-166 Z" fill="#b3261e" opacity="0.13"/>
+<path d="M70,470 L759,-109 L807,-46 Z" fill="#b3261e" opacity="0.13"/>
+<path d="M70,470 L849,20 L886,90 Z" fill="#b3261e" opacity="0.13"/>
+<rect x="66" y="380" width="48" height="70" fill="#1b1814"/>
+<rect x="130" y="318" width="48" height="132" fill="#1b1814"/>
+<rect x="194" y="256" width="48" height="194" fill="#1b1814"/>
+<rect x="258" y="194" width="48" height="256" fill="#1b1814"/>
+<rect x="322" y="132" width="48" height="318" fill="#1b1814"/>
+<rect x="386" y="70" width="48" height="380" fill="#b3261e"/>
+<path d="M386,56 l24,-26 l24,26 z" fill="#b3261e"/></g></svg>

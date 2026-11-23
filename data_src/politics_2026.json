@@ -1,0 +1,5923 @@
+{
+ "as_of": "2026-01-01",
+ "countries": {
+  "AFG": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [],
+   "treaty_us": 0,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 10,
+   "trade_ru": 5,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 2,
+   "nuclear": false,
+   "milex_bn": 0.5,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": null,
+   "align_us": -55,
+   "align_cn": 30,
+   "align_ru": 40,
+   "note": "Taliban emirate; Russia recognised it Jul 2025; Pakistan border clashes Oct 2025; milex a rough guess."
+  },
+  "ALB": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [
+    "NATO"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 0,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.6,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2029-05",
+   "align_us": 65,
+   "align_cn": -10,
+   "align_ru": -60,
+   "note": "EU candidate; consistently pro-US."
+  },
+  "DZA": {
+   "regime": "hybrid",
+   "orientation": "centre",
+   "memberships": [
+    "AU",
+    "OPEC"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 2,
+   "treaty_ru": 2,
+   "trade_us": 5,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 21.8,
+   "resources": [
+    "oil",
+    "gas",
+    "lng"
+   ],
+   "chokepoint": null,
+   "next_election": "2026-06",
+   "align_us": 5,
+   "align_cn": 45,
+   "align_ru": 45,
+   "note": "Major Russian arms client; non-aligned UNGA voter; tense with Morocco and France."
+  },
+  "AND": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 0,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-04",
+   "align_us": 30,
+   "align_cn": 0,
+   "align_ru": -30,
+   "note": "Microstate, no armed forces. Follows EU line on Russia sanctions."
+  },
+  "AGO": {
+   "regime": "hybrid",
+   "orientation": "left",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 45,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 1.3,
+   "resources": [
+    "oil",
+    "diamonds"
+   ],
+   "chokepoint": null,
+   "next_election": "2027-08",
+   "align_us": 35,
+   "align_cn": 40,
+   "align_ru": 15,
+   "note": "Left OPEC Jan 2024; US-backed Lobito corridor; Africa's largest Chinese debtor (oil-backed)."
+  },
+  "ATG": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 40,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2028-01",
+   "align_us": 30,
+   "align_cn": 25,
+   "align_ru": -5,
+   "note": "Small island state, recognises PRC; election due by early 2028."
+  },
+  "ARG": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 2,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 10,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "USA",
+     "level": 1,
+     "kind": "US Treasury $20bn swap line and peso support (Oct 2025)"
+    }
+   ],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 3.5,
+   "resources": [
+    "soy",
+    "grain",
+    "lithium",
+    "oil",
+    "gas"
+   ],
+   "chokepoint": null,
+   "next_election": "2027-10",
+   "align_us": 70,
+   "align_cn": -5,
+   "align_ru": -30,
+   "note": "Milei closely aligned with Trump, declined BRICS; China still a top trade partner."
+  },
+  "ARM": {
+   "regime": "hybrid",
+   "orientation": "centre",
+   "memberships": [
+    "CSTO",
+    "EAEU",
+    "CIS"
+   ],
+   "treaty_us": 2,
+   "treaty_cn": 1,
+   "treaty_ru": 3,
+   "trade_us": 0,
+   "trade_cn": 10,
+   "trade_ru": 40,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "RUS"
+   ],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 1.6,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-06",
+   "align_us": 40,
+   "align_cn": 15,
+   "align_ru": -15,
+   "note": "CSTO participation frozen since 2024 but treaty formally in force (3); Russian base at Gyumri; US Strategic Partnership Charter Jan 2025 and US-brokered peace with Azerbaijan Aug 2025; EIU hybrid."
+  },
+  "AUS": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [
+    "QUAD",
+    "AUKUS"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 10,
+   "trade_cn": 30,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 33.8,
+   "resources": [
+    "iron_ore",
+    "coal",
+    "lng",
+    "gas",
+    "lithium",
+    "gold",
+    "bauxite",
+    "uranium",
+    "rare_earths"
+   ],
+   "chokepoint": null,
+   "next_election": "2028-05",
+   "align_us": 70,
+   "align_cn": -15,
+   "align_ru": -65,
+   "note": "AUKUS reaffirmed Oct 2025; ties with China stabilised but cool; US Marines rotate through Darwin."
+  },
+  "AUT": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "EU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 5,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 5.0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2028-10",
+   "align_us": 30,
+   "align_cn": 0,
+   "align_ru": -40,
+   "note": "Neutral, not in NATO. Follows EU line on Russia sanctions."
+  },
+  "AZE": {
+   "regime": "autocracy",
+   "orientation": "right",
+   "memberships": [
+    "CIS"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 2,
+   "treaty_ru": 2,
+   "trade_us": 0,
+   "trade_cn": 10,
+   "trade_ru": 10,
+   "foreign_backing": [
+    {
+     "patron": "TUR",
+     "level": 1,
+     "kind": "Shusha alliance declaration; drones and training"
+    }
+   ],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 5.0,
+   "resources": [
+    "oil",
+    "gas"
+   ],
+   "chokepoint": null,
+   "next_election": "2029-09",
+   "align_us": 35,
+   "align_cn": 30,
+   "align_ru": -15,
+   "note": "V-Dem electoral autocracy with EIU <3, so autocracy; Russia ties strained 2025 (AZAL crash) and only partly repaired Oct 2025; Washington summit Aug 2025. RU treaty 2 = 2022 allied-interaction declaration."
+  },
+  "BHS": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 70,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.1,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-09",
+   "align_us": 45,
+   "align_cn": 10,
+   "align_ru": -15,
+   "note": "Election due by autumn 2026."
+  },
+  "BHR": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "GCC"
+   ],
+   "treaty_us": 2,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "SAU",
+     "level": 2,
+     "kind": "GCC financial support; 2011 Peninsula Shield deployment"
+    }
+   ],
+   "foreign_forces": [
+    "USA",
+    "GBR"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 1.5,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-11",
+   "align_us": 70,
+   "align_cn": 20,
+   "align_ru": 0,
+   "note": "Hosts US Fifth Fleet; US security pact C-SIPA (2023) short of mutual defence; Abraham Accords."
+  },
+  "BGD": {
+   "regime": "hybrid",
+   "orientation": "centre",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 2,
+   "treaty_ru": 1,
+   "trade_us": 10,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 4.0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-02",
+   "align_us": 30,
+   "align_cn": 40,
+   "align_ru": 0,
+   "note": "Unelected interim Yunus government since Aug 2024; election 12 Feb 2026; ties with India cooled."
+  },
+  "BRB": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 40,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.05,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-01",
+   "align_us": 20,
+   "align_cn": 20,
+   "align_ru": -5,
+   "note": "Election due by early 2027; PM hinted Dec 2025 at an early 2026 poll."
+  },
+  "BLR": {
+   "regime": "autocracy",
+   "orientation": "left",
+   "memberships": [
+    "CSTO",
+    "EAEU",
+    "CIS",
+    "SCO"
+   ],
+   "treaty_us": 0,
+   "treaty_cn": 2,
+   "treaty_ru": 3,
+   "trade_us": 0,
+   "trade_cn": 15,
+   "trade_ru": 60,
+   "foreign_backing": [
+    {
+     "patron": "RUS",
+     "level": 3,
+     "kind": "Union State: credit, cheap energy, 2024 security-guarantee treaty, Russian nuclear weapons"
+    }
+   ],
+   "foreign_forces": [
+    "RUS"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 1.5,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2029-02",
+   "align_us": -35,
+   "align_cn": 60,
+   "align_ru": 90,
+   "note": "Lukashenko re-elected Jan 2025; limited US thaw via prisoner releases 2025; milex estimated (no SIPRI data)."
+  },
+  "BEL": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 10,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 8.6,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2029-06",
+   "align_us": 45,
+   "align_cn": -5,
+   "align_ru": -60,
+   "note": "Hosts NATO and EU HQs; Euroclear holds most frozen Russian central-bank assets."
+  },
+  "BLZ": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 0,
+   "treaty_ru": 1,
+   "trade_us": 35,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "GBR"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.03,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2030-03",
+   "align_us": 35,
+   "align_cn": -15,
+   "align_ru": -15,
+   "note": "Recognises Taiwan; British Army training unit (BATSUB)."
+  },
+  "BEN": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "NGA",
+     "level": 1,
+     "kind": "Nigerian/ECOWAS intervention against Dec 2025 coup attempt"
+    }
+   ],
+   "foreign_forces": [
+    "NGA"
+   ],
+   "conflict": 2,
+   "nuclear": false,
+   "milex_bn": 0.2,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-01",
+   "align_us": 30,
+   "align_cn": 25,
+   "align_ru": -5,
+   "note": "Coup attempt 7 Dec 2025 foiled with Nigerian jets and ECOWAS troops; jihadist attacks in north; legislative 11 Jan, presidential 12 Apr 2026."
+  },
+  "BTN": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [],
+   "treaty_us": 0,
+   "treaty_cn": 0,
+   "treaty_ru": 0,
+   "trade_us": 0,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "IND",
+     "level": 2,
+     "kind": "Indian military training team, hydropower purchases, budget support"
+    }
+   ],
+   "foreign_forces": [
+    "IND"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.05,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2029-01",
+   "align_us": 10,
+   "align_cn": -10,
+   "align_ru": 0,
+   "note": "No formal diplomatic relations with US, China or Russia; India's close partner; China border talks."
+  },
+  "BOL": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 0.6,
+   "resources": [
+    "gas",
+    "lithium",
+    "tin_tantalum_tungsten"
+   ],
+   "chokepoint": null,
+   "next_election": "2030-08",
+   "align_us": 30,
+   "align_cn": 15,
+   "align_ru": 0,
+   "note": "Rodrigo Paz (centre-right) took office Nov 2025 and restored ties with US; BRICS partner, not member; Chinese/Russian lithium deals under review; EIU hybrid."
+  },
+  "BIH": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "RUS",
+     "level": 1,
+     "kind": "group: Republika Srpska leadership"
+    },
+    {
+     "patron": "SRB",
+     "level": 1,
+     "kind": "group: Republika Srpska"
+    }
+   ],
+   "foreign_forces": [],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 0.2,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-10",
+   "align_us": 35,
+   "align_cn": 10,
+   "align_ru": -15,
+   "note": "Divided state, values are a state-level average; RS leader Dodik removed from office 2025; EUFOR present."
+  },
+  "BWA": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.6,
+   "resources": [
+    "diamonds",
+    "copper"
+   ],
+   "chokepoint": null,
+   "next_election": "2029-10",
+   "align_us": 30,
+   "align_cn": 20,
+   "align_ru": 0,
+   "note": "UDC won Oct 2024, ending BDP's 58-year rule; diamond slump."
+  },
+  "BRA": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [
+    "BRICS"
+   ],
+   "treaty_us": 2,
+   "treaty_cn": 2,
+   "treaty_ru": 1,
+   "trade_us": 15,
+   "trade_cn": 25,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 20.9,
+   "resources": [
+    "oil",
+    "iron_ore",
+    "soy",
+    "grain",
+    "gold",
+    "bauxite"
+   ],
+   "chokepoint": null,
+   "next_election": "2026-10",
+   "align_us": -10,
+   "align_cn": 35,
+   "align_ru": 15,
+   "note": "US 50% tariffs and sanctions on a Supreme Court justice in 2025 (Cool); partial thaw after Lula-Trump talks Oct 2025."
+  },
+  "BRN": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "ASEAN"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "GBR"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.5,
+   "resources": [
+    "lng",
+    "oil"
+   ],
+   "chokepoint": null,
+   "next_election": null,
+   "align_us": 20,
+   "align_cn": 40,
+   "align_ru": 5,
+   "note": "Absolute monarchy; low-key South China Sea claimant; Gurkha garrison."
+  },
+  "BGR": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 0,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA",
+    "ITA"
+   ],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 2.2,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-04",
+   "align_us": 45,
+   "align_cn": 0,
+   "align_ru": -35,
+   "note": "Government resigned 11 Dec 2025 after mass protests; snap parliamentary election expected spring 2026 (date not yet set; presidential due Nov 2026); joins euro 1 Jan 2026."
+  },
+  "BFA": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 0,
+   "treaty_cn": 1,
+   "treaty_ru": 2,
+   "trade_us": 0,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "RUS",
+     "level": 1,
+     "kind": "Africa Corps detachment protecting the junta"
+    }
+   ],
+   "foreign_forces": [
+    "RUS"
+   ],
+   "conflict": 3,
+   "nuclear": false,
+   "milex_bn": 0.9,
+   "resources": [
+    "gold"
+   ],
+   "chokepoint": null,
+   "next_election": null,
+   "align_us": -35,
+   "align_cn": 30,
+   "align_ru": 70,
+   "note": "Junta (Traoré), transition extended to 2029; AES, left ECOWAS, AU-suspended; JNIM controls large areas (3 vs 4 is a judgement call)."
+  },
+  "BDI": {
+   "regime": "autocracy",
+   "orientation": "left",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 0.1,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-05",
+   "align_us": -10,
+   "align_cn": 40,
+   "align_ru": 25,
+   "note": "Burundian troops fight M23 in DR Congo; tense with Rwanda."
+  },
+  "CPV": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.01,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-05",
+   "align_us": 35,
+   "align_cn": 25,
+   "align_ru": -5,
+   "note": "Legislative election due spring 2026, presidential Oct 2026."
+  },
+  "KHM": {
+   "regime": "autocracy",
+   "orientation": "right",
+   "memberships": [
+    "ASEAN"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 2,
+   "treaty_ru": 1,
+   "trade_us": 25,
+   "trade_cn": 30,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "CHN",
+     "level": 1,
+     "kind": "aid and Ream naval base upgrade"
+    }
+   ],
+   "foreign_forces": [
+    "CHN"
+   ],
+   "conflict": 2,
+   "nuclear": false,
+   "milex_bn": 1.3,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2028-07",
+   "align_us": 15,
+   "align_cn": 70,
+   "align_ru": 20,
+   "note": "Border war with Thailand Jul and Dec 2025 (ceasefire 27 Dec); US is top export market and mediated; Chinese naval access at Ream (contested)."
+  },
+  "CMR": {
+   "regime": "autocracy",
+   "orientation": "right",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 2,
+   "nuclear": false,
+   "milex_bn": 0.5,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-02",
+   "align_us": 15,
+   "align_cn": 35,
+   "align_ru": 15,
+   "note": "Biya (92) re-elected Oct 2025 amid deadly protests; Anglophone and Boko Haram conflicts; legislative polls expected early 2026; EIU <3 so autocracy."
+  },
+  "CAN": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [
+    "NATO"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 65,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 29.3,
+   "resources": [
+    "oil",
+    "gas",
+    "lng",
+    "uranium",
+    "gold",
+    "nickel",
+    "copper",
+    "grain"
+   ],
+   "chokepoint": null,
+   "next_election": "2029-10",
+   "align_us": 30,
+   "align_cn": -15,
+   "align_ru": -70,
+   "note": "Ally strained by US tariffs and annexation talk (Warm, not Close); Carney-Xi thaw Oct 2025."
+  },
+  "CAF": {
+   "regime": "autocracy",
+   "orientation": "centre",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 2,
+   "trade_us": 0,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "RUS",
+     "level": 2,
+     "kind": "Wagner/Africa Corps regime protection paid partly in mining rights"
+    },
+    {
+     "patron": "RWA",
+     "level": 1,
+     "kind": "Rwandan bilateral troops"
+    }
+   ],
+   "foreign_forces": [
+    "RUS",
+    "RWA"
+   ],
+   "conflict": 2,
+   "nuclear": false,
+   "milex_bn": 0.1,
+   "resources": [
+    "gold",
+    "diamonds"
+   ],
+   "chokepoint": null,
+   "next_election": "2030-12",
+   "align_us": -10,
+   "align_cn": 25,
+   "align_ru": 75,
+   "note": "Touadéra re-elected 28 Dec 2025 (results pending 1 Jan); MINUSCA also present."
+  },
+  "TCD": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 20,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "ARE",
+     "level": 1,
+     "kind": "loans and military aid (reported link to RSF supply routes)"
+    }
+   ],
+   "foreign_forces": [],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 0.5,
+   "resources": [
+    "oil"
+   ],
+   "chokepoint": null,
+   "next_election": "2029-12",
+   "align_us": -10,
+   "align_cn": 30,
+   "align_ru": 25,
+   "note": "Ended French defence pact (forces left Jan 2025) and US presence 2024; on 2025 US travel ban; hosts Sudanese refugees."
+  },
+  "CHL": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 15,
+   "trade_cn": 35,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 6.0,
+   "resources": [
+    "copper",
+    "lithium",
+    "fisheries"
+   ],
+   "chokepoint": null,
+   "next_election": "2029-11",
+   "align_us": 15,
+   "align_cn": 30,
+   "align_ru": -25,
+   "note": "Boric (left) governs until 11 Mar 2026; right-wing Kast won Dec 2025 runoff, so expect a rightward, more pro-US shift."
+  },
+  "CHN": {
+   "regime": "autocracy",
+   "orientation": "left",
+   "memberships": [
+    "SCO",
+    "BRICS"
+   ],
+   "treaty_us": 0,
+   "treaty_cn": 0,
+   "treaty_ru": 2,
+   "trade_us": 10,
+   "trade_cn": 0,
+   "trade_ru": 5,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": true,
+   "milex_bn": 314,
+   "resources": [
+    "coal",
+    "rare_earths",
+    "gold",
+    "lithium",
+    "tin_tantalum_tungsten",
+    "iron_ore",
+    "grain",
+    "semiconductors",
+    "fisheries"
+   ],
+   "chokepoint": "taiwan_strait",
+   "next_election": null,
+   "align_us": -40,
+   "align_cn": 100,
+   "align_ru": 65,
+   "note": "Playable power; Busan truce with US (Oct 2025) eased trade war and paused rare-earth curbs; milex is SIPRI estimate."
+  },
+  "COL": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 2,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 25,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 3,
+   "nuclear": false,
+   "milex_bn": 15.1,
+   "resources": [
+    "oil",
+    "coal",
+    "gold"
+   ],
+   "chokepoint": null,
+   "next_election": "2026-03",
+   "align_us": -15,
+   "align_cn": 20,
+   "align_ru": 0,
+   "note": "US decertified drug cooperation and sanctioned Petro (Oct 2025); joined BRI 2025; ELN/FARC-dissident/Clan del Golfo conflict; legislative Mar, presidential May 2026."
+  },
+  "COM": {
+   "regime": "hybrid",
+   "orientation": "centre",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2029-01",
+   "align_us": 10,
+   "align_cn": 35,
+   "align_ru": 10,
+   "note": "Small island state; close to France, UAE and China."
+  },
+  "COG": {
+   "regime": "autocracy",
+   "orientation": "left",
+   "memberships": [
+    "AU",
+    "OPEC"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 2,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 40,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.3,
+   "resources": [
+    "oil"
+   ],
+   "chokepoint": null,
+   "next_election": "2026-03",
+   "align_us": 5,
+   "align_cn": 50,
+   "align_ru": 30,
+   "note": "Sassou Nguesso in power since 1997; China main oil buyer; presidential Mar 2026."
+  },
+  "CRI": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 40,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-02",
+   "align_us": 45,
+   "align_cn": 5,
+   "align_ru": -20,
+   "note": "No army; rising drug violence; general election 1 Feb 2026."
+  },
+  "HRV": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 0,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 1.8,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2028-04",
+   "align_us": 50,
+   "align_cn": -5,
+   "align_ru": -55,
+   "note": ""
+  },
+  "CUB": {
+   "regime": "autocracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 0,
+   "treaty_cn": 2,
+   "treaty_ru": 2,
+   "trade_us": 5,
+   "trade_cn": 10,
+   "trade_ru": 5,
+   "foreign_backing": [
+    {
+     "patron": "VEN",
+     "level": 1,
+     "kind": "subsidised oil"
+    },
+    {
+     "patron": "RUS",
+     "level": 1,
+     "kind": "oil and credit"
+    },
+    {
+     "patron": "CHN",
+     "level": 1,
+     "kind": "credit and solar parks"
+    }
+   ],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 1.0,
+   "resources": [
+    "nickel"
+   ],
+   "chokepoint": null,
+   "next_election": "2028-03",
+   "align_us": -75,
+   "align_cn": 55,
+   "align_ru": 65,
+   "note": "Severe blackouts and shortages; BRICS partner; US base at Guantánamo held against Cuba's wishes; milex estimated."
+  },
+  "CYP": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [
+    "EU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 0,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "GBR",
+    "GRC"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.6,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-05",
+   "align_us": 35,
+   "align_cn": 5,
+   "align_ru": -35,
+   "note": "Divided island; UK sovereign bases; not in NATO."
+  },
+  "CZE": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 0,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 6.4,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2028-01",
+   "align_us": 45,
+   "align_cn": -15,
+   "align_ru": -50,
+   "note": "Babiš (ANO) government sworn in Dec 2025, cooler on Ukraine aid; next national vote is the Jan 2028 presidential."
+  },
+  "CIV": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.8,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2030-10",
+   "align_us": 35,
+   "align_cn": 25,
+   "align_ru": 0,
+   "note": "Ouattara won 4th term Oct 2025 with main rivals barred; French base handed over Feb 2025."
+  },
+  "COD": {
+   "regime": "hybrid",
+   "orientation": "centre",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 2,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 45,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "RWA",
+     "level": 2,
+     "kind": "group: M23/AFC rebels (UN experts; Rwanda denies)"
+    },
+    {
+     "patron": "BDI",
+     "level": 1,
+     "kind": "Burundian troops fighting M23"
+    },
+    {
+     "patron": "UGA",
+     "level": 1,
+     "kind": "UPDF operations against ADF (also accused of aiding M23)"
+    }
+   ],
+   "foreign_forces": [
+    "RWA",
+    "UGA",
+    "BDI"
+   ],
+   "conflict": 4,
+   "nuclear": false,
+   "milex_bn": 0.8,
+   "resources": [
+    "cobalt",
+    "copper",
+    "tin_tantalum_tungsten",
+    "gold",
+    "diamonds"
+   ],
+   "chokepoint": null,
+   "next_election": "2028-12",
+   "align_us": 45,
+   "align_cn": 30,
+   "align_ru": 5,
+   "note": "M23 holds Goma and Bukavu and took Uvira Dec 2025 despite Washington Accords (4 Dec) and US-DRC strategic partnership (US treaty 2); EIU authoritarian but contested elections, so hybrid."
+  },
+  "DNK": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 10,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 9.9,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-10",
+   "align_us": 25,
+   "align_cn": -15,
+   "align_ru": -75,
+   "note": "US pressure over Greenland strains the alliance (Cordial, not Warm); US base at Pituffik, Greenland."
+  },
+  "DJI": {
+   "regime": "autocracy",
+   "orientation": "centre",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 2,
+   "treaty_cn": 2,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 25,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA",
+    "FRA",
+    "CHN",
+    "JPN",
+    "ITA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.2,
+   "resources": [],
+   "chokepoint": "bab_el_mandeb",
+   "next_election": "2026-04",
+   "align_us": 35,
+   "align_cn": 50,
+   "align_ru": 5,
+   "note": "Hosts US, French, Chinese, Japanese and Italian bases; Guelleh seeks a 6th term Apr 2026."
+  },
+  "DMA": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 35,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-12",
+   "align_us": 25,
+   "align_cn": 30,
+   "align_ru": -5,
+   "note": "PRC-friendly small island state."
+  },
+  "DOM": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 45,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.8,
+   "resources": [
+    "gold"
+   ],
+   "chokepoint": null,
+   "next_election": "2028-05",
+   "align_us": 55,
+   "align_cn": 5,
+   "align_ru": -15,
+   "note": "Allowed temporary US use of airports for Caribbean counter-drug operations Nov 2025."
+  },
+  "ECU": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 25,
+   "trade_cn": 20,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 2,
+   "nuclear": false,
+   "milex_bn": 2.5,
+   "resources": [
+    "oil",
+    "fisheries"
+   ],
+   "chokepoint": null,
+   "next_election": "2029-02",
+   "align_us": 55,
+   "align_cn": 10,
+   "align_ru": -15,
+   "note": "Noboa re-elected Apr 2025; voters rejected foreign bases Nov 2025; gang 'internal armed conflict'; EIU hybrid."
+  },
+  "EGY": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "AU",
+    "BRICS"
+   ],
+   "treaty_us": 2,
+   "treaty_cn": 2,
+   "treaty_ru": 2,
+   "trade_us": 5,
+   "trade_cn": 10,
+   "trade_ru": 5,
+   "foreign_backing": [
+    {
+     "patron": "USA",
+     "level": 1,
+     "kind": "$1.3bn/yr military aid"
+    },
+    {
+     "patron": "ARE",
+     "level": 1,
+     "kind": "$35bn Ras El Hekma investment and deposits"
+    }
+   ],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 4.0,
+   "resources": [
+    "gas"
+   ],
+   "chokepoint": "suez",
+   "next_election": "2029-12",
+   "align_us": 30,
+   "align_cn": 40,
+   "align_ru": 25,
+   "note": "Gaza mediator; Suez revenue hit by Red Sea attacks; US troops in Sinai MFO; V-Dem EA with EIU <3, so autocracy; milex uncertain."
+  },
+  "SLV": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 35,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.4,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-02",
+   "align_us": 65,
+   "align_cn": 10,
+   "align_ru": -10,
+   "note": "Bukele close to Trump; holds US deportees in CECOT; US forward operating site at Comalapa."
+  },
+  "GNQ": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "AU",
+    "OPEC"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 30,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "RUS",
+     "level": 1,
+     "kind": "reported Russian military instructors"
+    }
+   ],
+   "foreign_forces": [
+    "RUS"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.2,
+   "resources": [
+    "oil",
+    "gas",
+    "lng"
+   ],
+   "chokepoint": null,
+   "next_election": "2027-11",
+   "align_us": 5,
+   "align_cn": 45,
+   "align_ru": 35,
+   "note": "Obiang in power since 1979; small Russian training deployment reported 2024 (unconfirmed size)."
+  },
+  "ERI": {
+   "regime": "autocracy",
+   "orientation": "left",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 0,
+   "treaty_cn": 2,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 35,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.2,
+   "resources": [],
+   "chokepoint": "bab_el_mandeb",
+   "next_election": null,
+   "align_us": -40,
+   "align_cn": 45,
+   "align_ru": 55,
+   "note": "Closed one-party state; tension with Ethiopia over sea access; votes with Russia at UNGA."
+  },
+  "EST": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 5,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "GBR",
+    "FRA",
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 1.6,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-03",
+   "align_us": 65,
+   "align_cn": -25,
+   "align_ru": -95,
+   "note": "UK-led NATO battlegroup."
+  },
+  "ETH": {
+   "regime": "hybrid",
+   "orientation": "centre",
+   "memberships": [
+    "AU",
+    "BRICS"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 2,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 20,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "ARE",
+     "level": 1,
+     "kind": "drones and financing (reported)"
+    }
+   ],
+   "foreign_forces": [],
+   "conflict": 3,
+   "nuclear": false,
+   "milex_bn": 1.1,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-06",
+   "align_us": 15,
+   "align_cn": 45,
+   "align_ru": 25,
+   "note": "Fano insurgency in Amhara, OLA in Oromia; tension with Eritrea over Red Sea access."
+  },
+  "FJI": {
+   "regime": "hybrid",
+   "orientation": "centre",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 10,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.1,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-12",
+   "align_us": 40,
+   "align_cn": 15,
+   "align_ru": -10,
+   "note": "EIU hybrid; Rabuka government pro-Western; election due late 2026/early 2027."
+  },
+  "FIN": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 5,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 6.7,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-04",
+   "align_us": 55,
+   "align_cn": -15,
+   "align_ru": -85,
+   "note": "NATO since 2023; US defence cooperation agreement."
+  },
+  "FRA": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 5,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": true,
+   "milex_bn": 64.7,
+   "resources": [
+    "grain"
+   ],
+   "chokepoint": null,
+   "next_election": "2027-04",
+   "align_us": 40,
+   "align_cn": -5,
+   "align_ru": -65,
+   "note": "Repeated government collapses 2024-25 (Lecornu PM); independent streak towards US."
+  },
+  "GAB": {
+   "regime": "hybrid",
+   "orientation": "centre",
+   "memberships": [
+    "AU",
+    "OPEC"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 30,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "FRA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.3,
+   "resources": [
+    "oil",
+    "manganese"
+   ],
+   "chokepoint": null,
+   "next_election": "2030-09",
+   "align_us": 30,
+   "align_cn": 35,
+   "align_ru": 10,
+   "note": "Coup leader Oligui elected Apr 2025, AU suspension lifted; small French presence remains."
+  },
+  "GMB": {
+   "regime": "hybrid",
+   "orientation": "centre",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "SEN",
+     "level": 1,
+     "kind": "ECOWAS ECOMIG stabilisation force"
+    }
+   ],
+   "foreign_forces": [
+    "SEN"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.02,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-12",
+   "align_us": 20,
+   "align_cn": 30,
+   "align_ru": 0,
+   "note": "Presidential election Dec 2026."
+  },
+  "GEO": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 2,
+   "treaty_ru": 0,
+   "trade_us": 5,
+   "trade_cn": 10,
+   "trade_ru": 10,
+   "foreign_backing": [
+    {
+     "patron": "RUS",
+     "level": 3,
+     "kind": "group: Abkhazia and South Ossetia breakaway regions (Russian troops)"
+    }
+   ],
+   "foreign_forces": [
+    "RUS"
+   ],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 0.5,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2028-10",
+   "align_us": -5,
+   "align_cn": 25,
+   "align_ru": -15,
+   "note": "Georgian Dream froze EU accession Nov 2024; protests; US paused strategic partnership; no diplomatic relations with Russia since 2008 but government avoids confrontation."
+  },
+  "DEU": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 10,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 88.5,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2029-02",
+   "align_us": 50,
+   "align_cn": -10,
+   "align_ru": -65,
+   "note": "Merz government; largest European military donor to Ukraine; brigade deploying to Lithuania."
+  },
+  "GHA": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.4,
+   "resources": [
+    "gold"
+   ],
+   "chokepoint": null,
+   "next_election": "2028-12",
+   "align_us": 30,
+   "align_cn": 25,
+   "align_ru": 5,
+   "note": "Mahama returned Jan 2025."
+  },
+  "GRC": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 5,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 8.1,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-06",
+   "align_us": 55,
+   "align_cn": 10,
+   "align_ru": -40,
+   "note": "US bases at Souda Bay and Alexandroupolis; Chinese-owned Piraeus port."
+  },
+  "GRD": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 35,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-06",
+   "align_us": 30,
+   "align_cn": 20,
+   "align_ru": -5,
+   "note": ""
+  },
+  "GTM": {
+   "regime": "hybrid",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 0,
+   "treaty_ru": 1,
+   "trade_us": 35,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 0.5,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-06",
+   "align_us": 45,
+   "align_cn": -30,
+   "align_ru": -25,
+   "note": "Recognises Taiwan; Arévalo cooperates with US on migration; EIU hybrid."
+  },
+  "GIN": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 50,
+   "trade_ru": 5,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.5,
+   "resources": [
+    "bauxite",
+    "iron_ore",
+    "gold"
+   ],
+   "chokepoint": null,
+   "next_election": null,
+   "align_us": 10,
+   "align_cn": 45,
+   "align_ru": 20,
+   "note": "Junta leader Doumbouya won 28 Dec 2025 vote (sworn in Jan 2026); Simandou iron ore started Nov 2025; legislative polls not yet dated."
+  },
+  "GNB": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 0.03,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": null,
+   "align_us": 0,
+   "align_cn": 25,
+   "align_ru": 20,
+   "note": "Military seized power 26 Nov 2025 after disputed election (one-year transition); suspended by AU and ECOWAS."
+  },
+  "GUY": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 15,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.2,
+   "resources": [
+    "oil",
+    "gold",
+    "bauxite"
+   ],
+   "chokepoint": null,
+   "next_election": "2030-09",
+   "align_us": 55,
+   "align_cn": 10,
+   "align_ru": -15,
+   "note": "Exxon-led oil boom; Venezuela claims Essequibo; Ali re-elected Sep 2025."
+  },
+  "HTI": {
+   "regime": "hybrid",
+   "orientation": "none",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 0,
+   "treaty_ru": 1,
+   "trade_us": 55,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "USA",
+     "level": 1,
+     "kind": "main funder of the security mission"
+    },
+    {
+     "patron": "KEN",
+     "level": 1,
+     "kind": "Kenya-led police mission, transitioning to UN-authorised Gang Suppression Force"
+    }
+   ],
+   "foreign_forces": [
+    "KEN"
+   ],
+   "conflict": 3,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-08",
+   "align_us": 35,
+   "align_cn": -10,
+   "align_ru": -10,
+   "note": "Gangs control most of Port-au-Prince; unelected Transitional Council (mandate to 7 Feb 2026), neither V-Dem category fits so hybrid; recognises Taiwan; first round set for Aug 2026."
+  },
+  "HND": {
+   "regime": "hybrid",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 40,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 0.5,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2029-11",
+   "align_us": 10,
+   "align_cn": 20,
+   "align_ru": 5,
+   "note": "Castro (left) until 27 Jan 2026; Trump-backed Asfura declared winner 24 Dec 2025 and pledged to restore Taiwan ties, so expect US up and China down; US base Soto Cano."
+  },
+  "HUN": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 2,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 5,
+   "trade_ru": 5,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 4.7,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-04",
+   "align_us": 60,
+   "align_cn": 35,
+   "align_ru": 20,
+   "note": "Orbán close to Trump (US sanctions exemption for Russian energy Nov 2025); V-Dem electoral autocracy vs EIU flawed democracy (rule gives hybrid); election Apr 2026."
+  },
+  "ISL": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [
+    "NATO"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 10,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [
+    "fisheries"
+   ],
+   "chokepoint": null,
+   "next_election": "2028-11",
+   "align_us": 40,
+   "align_cn": -5,
+   "align_ru": -55,
+   "note": "No armed forces; rotational US/NATO presence at Keflavik."
+  },
+  "IND": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [
+    "SCO",
+    "BRICS",
+    "QUAD"
+   ],
+   "treaty_us": 2,
+   "treaty_cn": 1,
+   "treaty_ru": 2,
+   "trade_us": 10,
+   "trade_cn": 10,
+   "trade_ru": 5,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 2,
+   "nuclear": true,
+   "milex_bn": 86.1,
+   "resources": [
+    "coal",
+    "iron_ore",
+    "grain",
+    "bauxite"
+   ],
+   "chokepoint": null,
+   "next_election": "2029-04",
+   "align_us": 20,
+   "align_cn": -15,
+   "align_ru": 50,
+   "note": "V-Dem electoral autocracy vs EIU flawed democracy (rule gives hybrid; reviewer may prefer democracy); US 50% tariffs over Russian oil strained ties; partial China thaw 2025; Pakistan clash May 2025."
+  },
+  "IDN": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "ASEAN",
+    "BRICS"
+   ],
+   "treaty_us": 2,
+   "treaty_cn": 2,
+   "treaty_ru": 1,
+   "trade_us": 10,
+   "trade_cn": 25,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 10.0,
+   "resources": [
+    "coal",
+    "nickel",
+    "cobalt",
+    "tin_tantalum_tungsten",
+    "copper",
+    "gold",
+    "bauxite",
+    "lng",
+    "fisheries"
+   ],
+   "chokepoint": "malacca",
+   "next_election": "2029-02",
+   "align_us": 25,
+   "align_cn": 40,
+   "align_ru": 25,
+   "note": "Joined BRICS Jan 2025; non-aligned; Prabowo attended Beijing parade Sep 2025; Aug 2025 riots."
+  },
+  "IRN": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "SCO",
+    "BRICS",
+    "OPEC"
+   ],
+   "treaty_us": 0,
+   "treaty_cn": 2,
+   "treaty_ru": 2,
+   "trade_us": 0,
+   "trade_cn": 35,
+   "trade_ru": 5,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 7.9,
+   "resources": [
+    "oil",
+    "gas"
+   ],
+   "chokepoint": "hormuz",
+   "next_election": "2028-03",
+   "align_us": -90,
+   "align_cn": 50,
+   "align_ru": 45,
+   "note": "Struck by Israel and US Jun 2025; UN snapback sanctions Sep 2025; currency-driven protests since 28 Dec 2025; 2025 Russia treaty has no defence clause; China buys most oil (trade_cn includes unrecorded oil)."
+  },
+  "IRQ": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [
+    "OPEC"
+   ],
+   "treaty_us": 2,
+   "treaty_cn": 2,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 30,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "IRN",
+     "level": 2,
+     "kind": "group: Iran-aligned PMF factions (Kataib Hezbollah etc.)"
+    }
+   ],
+   "foreign_forces": [
+    "USA",
+    "TUR"
+   ],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 8.0,
+   "resources": [
+    "oil"
+   ],
+   "chokepoint": null,
+   "next_election": "2029-11",
+   "align_us": 10,
+   "align_cn": 30,
+   "align_ru": 15,
+   "note": "Sudani caretaker after Nov 2025 election; US forces leaving federal Iraq but staying in Erbil into 2026; Turkish bases in Kurdistan; EIU <3 but competitive elections, so hybrid."
+  },
+  "IRL": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [
+    "EU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 30,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 1.4,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2029-11",
+   "align_us": 35,
+   "align_cn": 5,
+   "align_ru": -55,
+   "note": "Neutral; very exposed to US pharma/tech trade; strongly pro-Palestinian stance."
+  },
+  "ISR": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 15,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "USA",
+     "level": 2,
+     "kind": "military aid, munitions and air defence"
+    }
+   ],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 2,
+   "nuclear": true,
+   "milex_bn": 46.5,
+   "resources": [
+    "gas"
+   ],
+   "chokepoint": null,
+   "next_election": "2026-10",
+   "align_us": 90,
+   "align_cn": -20,
+   "align_ru": -10,
+   "note": "No formal US treaty but de facto alliance (3); Gaza ceasefire since Oct 2025 fragile; recognised Somaliland 26 Dec 2025; undeclared nuclear arsenal."
+  },
+  "ITA": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 10,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 38.0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-09",
+   "align_us": 60,
+   "align_cn": -5,
+   "align_ru": -45,
+   "note": "Meloni close to Trump; left BRI 2023."
+  },
+  "JAM": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 40,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 0.3,
+   "resources": [
+    "bauxite"
+   ],
+   "chokepoint": null,
+   "next_election": "2030-09",
+   "align_us": 40,
+   "align_cn": 15,
+   "align_ru": -10,
+   "note": "Holness re-elected Sep 2025; Hurricane Melissa damage Oct 2025."
+  },
+  "JPN": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "QUAD"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 15,
+   "trade_cn": 20,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 55.3,
+   "resources": [
+    "semiconductors",
+    "fisheries"
+   ],
+   "chokepoint": null,
+   "next_election": "2028-07",
+   "align_us": 75,
+   "align_cn": -45,
+   "align_ru": -50,
+   "note": "Takaichi PM Oct 2025; sharp row with China after her Taiwan remarks Nov 2025; no snap poll called as of 1 Jan (next due 2028)."
+  },
+  "JOR": {
+   "regime": "hybrid",
+   "orientation": "none",
+   "memberships": [],
+   "treaty_us": 2,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 15,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "USA",
+     "level": 2,
+     "kind": "about $1.45bn/yr aid; bases"
+    }
+   ],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 2.3,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2028-09",
+   "align_us": 60,
+   "align_cn": 15,
+   "align_ru": 0,
+   "note": "Hosts US forces; peace with Israel strained by Gaza."
+  },
+  "KAZ": {
+   "regime": "hybrid",
+   "orientation": "centre",
+   "memberships": [
+    "CSTO",
+    "SCO",
+    "EAEU",
+    "CIS"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 2,
+   "treaty_ru": 3,
+   "trade_us": 5,
+   "trade_cn": 20,
+   "trade_ru": 20,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 2.0,
+   "resources": [
+    "oil",
+    "uranium",
+    "coal",
+    "copper",
+    "grain"
+   ],
+   "chokepoint": null,
+   "next_election": "2028-03",
+   "align_us": 30,
+   "align_cn": 40,
+   "align_ru": 40,
+   "note": "Multi-vector; joined Abraham Accords Nov 2025; oil exports depend on Russian CPC route; US 'enhanced strategic partnership' treated as 1."
+  },
+  "KEN": {
+   "regime": "hybrid",
+   "orientation": "centre",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 2,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "GBR",
+    "USA"
+   ],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 1.3,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-08",
+   "align_us": 45,
+   "align_cn": 25,
+   "align_ru": 0,
+   "note": "US major non-NATO ally (2024); led Haiti mission; youth protests 2024-25; EIU hybrid."
+  },
+  "KIR": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [
+    "fisheries"
+   ],
+   "chokepoint": null,
+   "next_election": "2028-08",
+   "align_us": 5,
+   "align_cn": 50,
+   "align_ru": 0,
+   "note": "Switched to PRC 2019; Chinese police presence."
+  },
+  "KOS": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 2,
+   "treaty_cn": 0,
+   "treaty_ru": 0,
+   "trade_us": 0,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "USA",
+     "level": 1,
+     "kind": "NATO KFOR security guarantee"
+    }
+   ],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 0.15,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2029-12",
+   "align_us": 75,
+   "align_cn": -30,
+   "align_ru": -70,
+   "note": "Not recognised by Russia, China or Serbia; Kurti's VV won 28 Dec 2025 snap vote; KFOR present; north tense."
+  },
+  "KWT": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "GCC",
+    "OPEC"
+   ],
+   "treaty_us": 2,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 20,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 7.8,
+   "resources": [
+    "oil"
+   ],
+   "chokepoint": null,
+   "next_election": null,
+   "align_us": 55,
+   "align_cn": 25,
+   "align_ru": 5,
+   "note": "Parliament suspended since May 2024; hosts large US presence."
+  },
+  "KGZ": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [
+    "CSTO",
+    "SCO",
+    "EAEU",
+    "CIS"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 2,
+   "treaty_ru": 3,
+   "trade_us": 0,
+   "trade_cn": 35,
+   "trade_ru": 25,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "RUS"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.3,
+   "resources": [
+    "gold"
+   ],
+   "chokepoint": null,
+   "next_election": "2027-01",
+   "align_us": 5,
+   "align_cn": 45,
+   "align_ru": 60,
+   "note": "Russian Kant air base; Tajik border deal Mar 2025; re-export trade with Russia; snap parliamentary vote Nov 2025."
+  },
+  "LAO": {
+   "regime": "autocracy",
+   "orientation": "left",
+   "memberships": [
+    "ASEAN"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 2,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 30,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "CHN",
+     "level": 2,
+     "kind": "railway debt and investment dependence"
+    }
+   ],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.1,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-02",
+   "align_us": 5,
+   "align_cn": 70,
+   "align_ru": 40,
+   "note": "One-party state; National Assembly vote Feb 2026."
+  },
+  "LVA": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 5,
+   "trade_cn": 5,
+   "trade_ru": 5,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "CAN",
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 1.5,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-10",
+   "align_us": 65,
+   "align_cn": -25,
+   "align_ru": -90,
+   "note": "Canada-led NATO brigade; residual Russia trade about 4%."
+  },
+  "LBN": {
+   "regime": "hybrid",
+   "orientation": "centre",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 10,
+   "trade_ru": 5,
+   "foreign_backing": [
+    {
+     "patron": "IRN",
+     "level": 2,
+     "kind": "group: Hezbollah"
+    },
+    {
+     "patron": "USA",
+     "level": 1,
+     "kind": "aid to Lebanese Armed Forces"
+    }
+   ],
+   "foreign_forces": [
+    "ISR"
+   ],
+   "conflict": 2,
+   "nuclear": false,
+   "milex_bn": 0.6,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-05",
+   "align_us": 35,
+   "align_cn": 5,
+   "align_ru": -5,
+   "note": "Aoun/Salam government seeks Hezbollah disarmament; Israel holds five points in south and keeps striking despite Nov 2024 ceasefire; UNIFIL present."
+  },
+  "LSO": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 10,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.04,
+   "resources": [
+    "diamonds"
+   ],
+   "chokepoint": null,
+   "next_election": "2027-10",
+   "align_us": 10,
+   "align_cn": 25,
+   "align_ru": 0,
+   "note": "Garment exports hit by US tariffs; enclave of South Africa."
+  },
+  "LBR": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.02,
+   "resources": [
+    "iron_ore"
+   ],
+   "chokepoint": null,
+   "next_election": "2029-10",
+   "align_us": 45,
+   "align_cn": 25,
+   "align_ru": 0,
+   "note": "Historic US ties; EIU hybrid."
+  },
+  "LBY": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "AU",
+    "OPEC"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "TUR",
+     "level": 2,
+     "kind": "military support to Tripoli government (GNU)"
+    },
+    {
+     "patron": "RUS",
+     "level": 2,
+     "kind": "group: Haftar's LNA in the east; Africa Corps logistics bases"
+    },
+    {
+     "patron": "ARE",
+     "level": 1,
+     "kind": "group: Haftar's LNA"
+    },
+    {
+     "patron": "EGY",
+     "level": 1,
+     "kind": "group: Haftar's LNA"
+    }
+   ],
+   "foreign_forces": [
+    "TUR",
+    "RUS"
+   ],
+   "conflict": 2,
+   "nuclear": false,
+   "milex_bn": 2.5,
+   "resources": [
+    "oil",
+    "gas"
+   ],
+   "chokepoint": null,
+   "next_election": null,
+   "align_us": 20,
+   "align_cn": 5,
+   "align_ru": -15,
+   "note": "Values are for the UN-recognised Tripoli government; the eastern Haftar camp is closer to Russia; no national election date; milex a guess."
+  },
+  "LIE": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 10,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2029-02",
+   "align_us": 30,
+   "align_cn": 0,
+   "align_ru": -30,
+   "note": "Customs union with Switzerland; no army. Follows EU line on Russia sanctions."
+  },
+  "LTU": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 0,
+   "treaty_ru": 0,
+   "trade_us": 5,
+   "trade_cn": 0,
+   "trade_ru": 5,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "DEU",
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 2.5,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2028-10",
+   "align_us": 65,
+   "align_cn": -40,
+   "align_ru": -95,
+   "note": "Relations with China at chargé level since 2021 Taiwan office row (treaty 0); German brigade deploying."
+  },
+  "LUX": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 5,
+   "trade_cn": 0,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.8,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2028-10",
+   "align_us": 45,
+   "align_cn": 0,
+   "align_ru": -55,
+   "note": ""
+  },
+  "MDG": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 10,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 0.1,
+   "resources": [
+    "nickel"
+   ],
+   "chokepoint": null,
+   "next_election": null,
+   "align_us": 5,
+   "align_cn": 25,
+   "align_ru": 10,
+   "note": "Military (Col. Randrianirina) took power Oct 2025 after Gen Z protests; AU suspended it; elections promised within two years."
+  },
+  "MWI": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.06,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2030-09",
+   "align_us": 30,
+   "align_cn": 20,
+   "align_ru": 0,
+   "note": "Mutharika won Sep 2025 (peaceful handover); EIU hybrid."
+  },
+  "MYS": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [
+    "ASEAN"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 2,
+   "treaty_ru": 1,
+   "trade_us": 10,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 4.3,
+   "resources": [
+    "lng",
+    "oil",
+    "gas",
+    "rare_earths",
+    "semiconductors"
+   ],
+   "chokepoint": "malacca",
+   "next_election": "2028-02",
+   "align_us": 25,
+   "align_cn": 40,
+   "align_ru": 10,
+   "note": "2025 ASEAN chair; BRICS partner, not member; US trade deal Oct 2025."
+  },
+  "MDV": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 2,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.1,
+   "resources": [
+    "fisheries"
+   ],
+   "chokepoint": null,
+   "next_election": "2028-09",
+   "align_us": 15,
+   "align_cn": 40,
+   "align_ru": 5,
+   "note": "Muizzu tilted to China, then mended ties with India (currency support 2024-25)."
+  },
+  "MLI": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 0,
+   "treaty_cn": 1,
+   "treaty_ru": 2,
+   "trade_us": 0,
+   "trade_cn": 10,
+   "trade_ru": 5,
+   "foreign_backing": [
+    {
+     "patron": "RUS",
+     "level": 2,
+     "kind": "Africa Corps (ex-Wagner) security for junta"
+    }
+   ],
+   "foreign_forces": [
+    "RUS"
+   ],
+   "conflict": 3,
+   "nuclear": false,
+   "milex_bn": 0.9,
+   "resources": [
+    "gold",
+    "lithium"
+   ],
+   "chokepoint": null,
+   "next_election": null,
+   "align_us": -30,
+   "align_cn": 30,
+   "align_ru": 70,
+   "note": "Junta (Goïta, 5-year mandate 2025); JNIM fuel blockade of Bamako since Sep 2025; AES, AU-suspended."
+  },
+  "MLT": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [
+    "EU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 5,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.1,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-03",
+   "align_us": 25,
+   "align_cn": 15,
+   "align_ru": -30,
+   "note": "Neutral; recognised Palestine Sep 2025."
+  },
+  "MHL": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [],
+   "treaty_us": 3,
+   "treaty_cn": 0,
+   "treaty_ru": 1,
+   "trade_us": 15,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "USA",
+     "level": 3,
+     "kind": "Compact of Free Association: US defence responsibility and grant funding"
+    }
+   ],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [
+    "fisheries"
+   ],
+   "chokepoint": null,
+   "next_election": "2027-11",
+   "align_us": 75,
+   "align_cn": -40,
+   "align_ru": -20,
+   "note": "Recognises Taiwan; US Reagan Test Site at Kwajalein; trade figures distorted by ship registry."
+  },
+  "MRT": {
+   "regime": "hybrid",
+   "orientation": "centre",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 25,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.3,
+   "resources": [
+    "iron_ore",
+    "gas",
+    "lng",
+    "fisheries"
+   ],
+   "chokepoint": null,
+   "next_election": "2028-05",
+   "align_us": 20,
+   "align_cn": 30,
+   "align_ru": 5,
+   "note": "Stable amid Sahel turmoil; GTA LNG with Senegal."
+  },
+  "MUS": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2029-11",
+   "align_us": 15,
+   "align_cn": 25,
+   "align_ru": 0,
+   "note": "Chagos sovereignty deal with UK (US keeps Diego Garcia) signed May 2025, ratification pending."
+  },
+  "MEX": {
+   "regime": "hybrid",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 60,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 2,
+   "nuclear": false,
+   "milex_bn": 16.7,
+   "resources": [
+    "oil",
+    "gold"
+   ],
+   "chokepoint": null,
+   "next_election": "2027-06",
+   "align_us": 25,
+   "align_cn": 10,
+   "align_ru": -10,
+   "note": "EIU hybrid; Sheinbaum cooperating on cartels and migration under US tariff pressure; cartel violence (2 = high criminal violence, not insurgency)."
+  },
+  "FSM": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 25,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "USA",
+     "level": 3,
+     "kind": "Compact of Free Association: US defence responsibility and grant funding"
+    }
+   ],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [
+    "fisheries"
+   ],
+   "chokepoint": null,
+   "next_election": "2027-03",
+   "align_us": 75,
+   "align_cn": 5,
+   "align_ru": -40,
+   "note": "Cut relations with Russia 2022; recognises PRC."
+  },
+  "MDA": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "CIS"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 0,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "RUS",
+     "level": 2,
+     "kind": "group: Transnistria breakaway region (troops, gas)"
+    },
+    {
+     "patron": "ROU",
+     "level": 1,
+     "kind": "energy and budget support to government"
+    }
+   ],
+   "foreign_forces": [
+    "RUS"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.1,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2028-10",
+   "align_us": 40,
+   "align_cn": 0,
+   "align_ru": -60,
+   "note": "PAS kept majority Sep 2025; CIS exit under way but still a member 1 Jan 2026; Russian troops in Transnistria."
+  },
+  "MCO": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 5,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2028-02",
+   "align_us": 30,
+   "align_cn": 0,
+   "align_ru": -30,
+   "note": "Prince keeps executive power (not rated by V-Dem/EIU; FH Free); French defence. Follows EU line on Russia sanctions."
+  },
+  "MNG": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 2,
+   "treaty_cn": 2,
+   "treaty_ru": 2,
+   "trade_us": 0,
+   "trade_cn": 65,
+   "trade_ru": 15,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.15,
+   "resources": [
+    "coal",
+    "copper"
+   ],
+   "chokepoint": null,
+   "next_election": "2027-06",
+   "align_us": 30,
+   "align_cn": 20,
+   "align_ru": 30,
+   "note": "'Third neighbour' policy; landlocked between Russia (fuel) and China (exports); PM changes 2025."
+  },
+  "MNE": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [
+    "NATO"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 0,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.15,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-06",
+   "align_us": 45,
+   "align_cn": 5,
+   "align_ru": -40,
+   "note": "EU accession frontrunner."
+  },
+  "MAR": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 2,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 6.0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-09",
+   "align_us": 60,
+   "align_cn": 15,
+   "align_ru": 0,
+   "note": "US recognises Moroccan sovereignty over Western Sahara; UNSC backed autonomy plan Oct 2025; Abraham Accords; Gen Z protests autumn 2025."
+  },
+  "MOZ": {
+   "regime": "hybrid",
+   "orientation": "left",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "RWA",
+     "level": 1,
+     "kind": "Rwandan troops against Cabo Delgado insurgency"
+    }
+   ],
+   "foreign_forces": [
+    "RWA"
+   ],
+   "conflict": 2,
+   "nuclear": false,
+   "milex_bn": 0.3,
+   "resources": [
+    "lng",
+    "gas",
+    "coal"
+   ],
+   "chokepoint": null,
+   "next_election": "2029-10",
+   "align_us": 20,
+   "align_cn": 35,
+   "align_ru": 15,
+   "note": "Islamist insurgency in Cabo Delgado; deadly post-election unrest 2024-25."
+  },
+  "MMR": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "ASEAN"
+   ],
+   "treaty_us": 0,
+   "treaty_cn": 2,
+   "treaty_ru": 2,
+   "trade_us": 0,
+   "trade_cn": 35,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "CHN",
+     "level": 2,
+     "kind": "junta: arms, diplomatic cover, pressure on ethnic armed groups"
+    },
+    {
+     "patron": "RUS",
+     "level": 1,
+     "kind": "junta: aircraft and arms"
+    }
+   ],
+   "foreign_forces": [],
+   "conflict": 4,
+   "nuclear": false,
+   "milex_bn": 4.0,
+   "resources": [
+    "rare_earths",
+    "tin_tantalum_tungsten",
+    "gas"
+   ],
+   "chokepoint": null,
+   "next_election": "2026-01",
+   "align_us": -40,
+   "align_cn": 55,
+   "align_ru": 65,
+   "note": "Civil war; junta-run election in phases 28 Dec 2025 to 25 Jan 2026 (USDP sweeping); China brokered ceasefires; milex estimated."
+  },
+  "CYN": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 0,
+   "treaty_cn": 0,
+   "treaty_ru": 0,
+   "trade_us": 0,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "TUR",
+     "level": 3,
+     "kind": "Turkish troops, budget support, sole recognition"
+    }
+   ],
+   "foreign_forces": [
+    "TUR"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-01",
+   "align_us": -5,
+   "align_cn": 0,
+   "align_ru": 0,
+   "note": "Recognised only by Turkey; pro-federation Erhürman elected president Oct 2025; UBP-led cabinet; trade almost all with Turkey."
+  },
+  "NAM": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.4,
+   "resources": [
+    "uranium",
+    "diamonds"
+   ],
+   "chokepoint": null,
+   "next_election": "2029-11",
+   "align_us": 5,
+   "align_cn": 45,
+   "align_ru": 25,
+   "note": "Chinese-owned uranium mines; SWAPO retained power 2024."
+  },
+  "NRU": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "AUS",
+     "level": 2,
+     "kind": "budget dependence; 2024 Nauru-Australia security treaty"
+    }
+   ],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2028-10",
+   "align_us": 30,
+   "align_cn": 30,
+   "align_ru": 0,
+   "note": "Switched to PRC Jan 2024; Adeang re-elected after Oct 2025 vote; Australia has a veto on its security deals."
+  },
+  "NPL": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 0.4,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-03",
+   "align_us": 15,
+   "align_cn": 25,
+   "align_ru": 5,
+   "note": "Gen Z uprising toppled Oli Sep 2025; interim PM Karki; election 5 Mar 2026; trade dominated by India."
+  },
+  "NLD": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 10,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 23.2,
+   "resources": [
+    "semiconductors"
+   ],
+   "chokepoint": null,
+   "next_election": "2029-10",
+   "align_us": 50,
+   "align_cn": -15,
+   "align_ru": -70,
+   "note": "Caretaker Schoof cabinet after D66 won Oct 2025 election (centrist coalition talks ongoing); seized Nexperia Oct 2025; ASML lithography."
+  },
+  "NZL": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 2,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 10,
+   "trade_cn": 20,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 2.9,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-11",
+   "align_us": 55,
+   "align_cn": 0,
+   "align_ru": -55,
+   "note": "Five Eyes; ANZUS obligations to NZ suspended since 1986 (2)."
+  },
+  "NIC": {
+   "regime": "autocracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 0,
+   "treaty_cn": 2,
+   "treaty_ru": 2,
+   "trade_us": 40,
+   "trade_cn": 10,
+   "trade_ru": 5,
+   "foreign_backing": [
+    {
+     "patron": "RUS",
+     "level": 1,
+     "kind": "military cooperation pact, arms, wheat and oil"
+    }
+   ],
+   "foreign_forces": [
+    "RUS"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.1,
+   "resources": [
+    "gold"
+   ],
+   "chokepoint": null,
+   "next_election": "2026-11",
+   "align_us": -65,
+   "align_cn": 50,
+   "align_ru": 65,
+   "note": "Ortega-Murillo co-presidency (2025 reform); US still top export market despite sanctions; small Russian rotations reported."
+  },
+  "NER": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 0,
+   "treaty_cn": 1,
+   "treaty_ru": 2,
+   "trade_us": 0,
+   "trade_cn": 20,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "RUS",
+     "level": 1,
+     "kind": "Africa Corps detachment protecting junta"
+    }
+   ],
+   "foreign_forces": [
+    "RUS"
+   ],
+   "conflict": 3,
+   "nuclear": false,
+   "milex_bn": 0.4,
+   "resources": [
+    "uranium"
+   ],
+   "chokepoint": null,
+   "next_election": null,
+   "align_us": -30,
+   "align_cn": 25,
+   "align_ru": 60,
+   "note": "Junta (Tiani) expelled French and US forces; nationalised Orano's uranium mine Jun 2025; AES, AU-suspended."
+  },
+  "NGA": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [
+    "AU",
+    "OPEC"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 10,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 3,
+   "nuclear": false,
+   "milex_bn": 2.5,
+   "resources": [
+    "oil",
+    "gas",
+    "lng"
+   ],
+   "chokepoint": null,
+   "next_election": "2027-02",
+   "align_us": 20,
+   "align_cn": 30,
+   "align_ru": 10,
+   "note": "Jihadist insurgency NE, banditry NW; US named it a 'country of particular concern' then struck ISIS in Sokoto with Nigerian consent 25 Dec 2025; BRICS partner."
+  },
+  "PRK": {
+   "regime": "autocracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 0,
+   "treaty_cn": 3,
+   "treaty_ru": 3,
+   "trade_us": 0,
+   "trade_cn": 95,
+   "trade_ru": 5,
+   "foreign_backing": [
+    {
+     "patron": "CHN",
+     "level": 2,
+     "kind": "economic lifeline (~95% of recorded trade), diplomatic cover"
+    },
+    {
+     "patron": "RUS",
+     "level": 2,
+     "kind": "2024 treaty: oil, food, technology for troops and munitions"
+    }
+   ],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": true,
+   "milex_bn": 4.0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": null,
+   "align_us": -90,
+   "align_cn": 55,
+   "align_ru": 85,
+   "note": "Troops and munitions sent to Russia; milex highly uncertain."
+  },
+  "MKD": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "NATO"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 0,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.4,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2028-05",
+   "align_us": 50,
+   "align_cn": 0,
+   "align_ru": -40,
+   "note": ""
+  },
+  "NOR": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [
+    "NATO"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 5,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 10.4,
+   "resources": [
+    "oil",
+    "gas",
+    "fisheries"
+   ],
+   "chokepoint": null,
+   "next_election": "2029-09",
+   "align_us": 50,
+   "align_cn": -10,
+   "align_ru": -65,
+   "note": "Støre re-elected Sep 2025; Europe's main gas supplier."
+  },
+  "OMN": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "GCC"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 30,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "GBR"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 6.5,
+   "resources": [
+    "oil",
+    "lng"
+   ],
+   "chokepoint": "hormuz",
+   "next_election": "2027-10",
+   "align_us": 35,
+   "align_cn": 30,
+   "align_ru": 10,
+   "note": "Neutral mediator (US-Iran talks 2025); US has access rights, UK base at Duqm."
+  },
+  "PAK": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [
+    "SCO"
+   ],
+   "treaty_us": 2,
+   "treaty_cn": 2,
+   "treaty_ru": 1,
+   "trade_us": 10,
+   "trade_cn": 20,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "CHN",
+     "level": 2,
+     "kind": "about 80% of arms imports; CPEC loans"
+    },
+    {
+     "patron": "SAU",
+     "level": 1,
+     "kind": "deposits and deferred oil payments"
+    }
+   ],
+   "foreign_forces": [],
+   "conflict": 3,
+   "nuclear": true,
+   "milex_bn": 10.2,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2029-02",
+   "align_us": 35,
+   "align_cn": 80,
+   "align_ru": 0,
+   "note": "Military-dominated (Field Marshal Munir); warm Trump ties 2025; Saudi mutual defence pact Sep 2025; India clash May 2025, Afghan border fighting Oct 2025; TTP and Baloch insurgencies; EIU <3 but competitive elections, so hybrid."
+  },
+  "PLW": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [],
+   "treaty_us": 3,
+   "treaty_cn": 0,
+   "treaty_ru": 1,
+   "trade_us": 25,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "USA",
+     "level": 3,
+     "kind": "Compact of Free Association: US defence responsibility and grant funding"
+    }
+   ],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2028-11",
+   "align_us": 80,
+   "align_cn": -40,
+   "align_ru": -20,
+   "note": "Recognises Taiwan; US radar and airfield projects."
+  },
+  "PSX": {
+   "regime": "autocracy",
+   "orientation": "centre",
+   "memberships": [],
+   "treaty_us": 0,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "IRN",
+     "level": 1,
+     "kind": "group: Hamas and Palestinian Islamic Jihad"
+    }
+   ],
+   "foreign_forces": [
+    "ISR"
+   ],
+   "conflict": 3,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": null,
+   "align_us": -15,
+   "align_cn": 40,
+   "align_ru": 35,
+   "note": "Values for the Palestinian Authority (no elections since 2006); Gaza ceasefire since 10 Oct 2025 with Israeli forces holding about half of Gaza; Israel dominates trade."
+  },
+  "PAN": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 2,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 25,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": "panama",
+   "next_election": "2029-05",
+   "align_us": 35,
+   "align_cn": -5,
+   "align_ru": -10,
+   "note": "Left BRI 2025 under US pressure; Apr 2025 MOU allows rotational US forces; no army (milex 0)."
+  },
+  "PNG": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [],
+   "treaty_us": 2,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 20,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "AUS",
+     "level": 1,
+     "kind": "budget and security support; Pukpuk mutual defence treaty signed Oct 2025"
+    }
+   ],
+   "foreign_forces": [],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 0.1,
+   "resources": [
+    "lng",
+    "gold",
+    "copper"
+   ],
+   "chokepoint": null,
+   "next_election": "2027-06",
+   "align_us": 50,
+   "align_cn": 10,
+   "align_ru": -10,
+   "note": "US defence cooperation agreement 2023; tribal violence."
+  },
+  "PRY": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 0,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.5,
+   "resources": [
+    "soy"
+   ],
+   "chokepoint": null,
+   "next_election": "2028-04",
+   "align_us": 60,
+   "align_cn": -30,
+   "align_ru": -25,
+   "note": "Recognises Taiwan; Peña close to US."
+  },
+  "PER": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 15,
+   "trade_cn": 30,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 3.0,
+   "resources": [
+    "copper",
+    "gold",
+    "tin_tantalum_tungsten",
+    "fisheries"
+   ],
+   "chokepoint": null,
+   "next_election": "2026-04",
+   "align_us": 25,
+   "align_cn": 25,
+   "align_ru": -10,
+   "note": "Interim president Jerí since Boluarte's removal Oct 2025; COSCO-run Chancay port; EIU hybrid; election 12 Apr 2026."
+  },
+  "PHL": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "ASEAN"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 10,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 5.0,
+   "resources": [
+    "nickel"
+   ],
+   "chokepoint": null,
+   "next_election": "2028-05",
+   "align_us": 75,
+   "align_cn": -50,
+   "align_ru": -15,
+   "note": "South China Sea confrontations with China; EDCA sites host rotational US forces; Duterte in ICC custody since Mar 2025."
+  },
+  "POL": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 5,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA",
+    "GBR"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 38.0,
+   "resources": [
+    "coal",
+    "copper"
+   ],
+   "chokepoint": null,
+   "next_election": "2027-10",
+   "align_us": 70,
+   "align_cn": -15,
+   "align_ru": -90,
+   "note": "Highest NATO spender by GDP share; PiS-backed Nawrocki president since Aug 2025, Tusk government."
+  },
+  "PRT": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 5,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 4.6,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-01",
+   "align_us": 45,
+   "align_cn": 0,
+   "align_ru": -55,
+   "note": "Presidential election 18 Jan 2026; US base at Lajes (Azores)."
+  },
+  "QAT": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "GCC"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA",
+    "TUR",
+    "GBR"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 13.0,
+   "resources": [
+    "lng",
+    "gas"
+   ],
+   "chokepoint": null,
+   "next_election": null,
+   "align_us": 60,
+   "align_cn": 30,
+   "align_ru": 15,
+   "note": "Hosts Al Udeid; US executive-order security guarantee Oct 2025 after Israeli strike on Doha (counted as 3, no treaty); Gaza/Iran mediator; milex estimated."
+  },
+  "ROU": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 0,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA",
+    "FRA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 8.6,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2028-12",
+   "align_us": 60,
+   "align_cn": -10,
+   "align_ru": -75,
+   "note": "Annulled 2024 vote rerun May 2025 (Dan won); US announced partial troop cut Oct 2025; French-led NATO battlegroup."
+  },
+  "RUS": {
+   "regime": "autocracy",
+   "orientation": "right",
+   "memberships": [
+    "CSTO",
+    "SCO",
+    "BRICS",
+    "EAEU",
+    "CIS"
+   ],
+   "treaty_us": 0,
+   "treaty_cn": 2,
+   "treaty_ru": 0,
+   "trade_us": 0,
+   "trade_cn": 35,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "PRK"
+   ],
+   "conflict": 3,
+   "nuclear": true,
+   "milex_bn": 149,
+   "resources": [
+    "oil",
+    "gas",
+    "lng",
+    "coal",
+    "gold",
+    "diamonds",
+    "nickel",
+    "platinum",
+    "grain",
+    "fisheries"
+   ],
+   "chokepoint": null,
+   "next_election": "2026-09",
+   "align_us": -40,
+   "align_cn": 70,
+   "align_ru": 100,
+   "note": "Playable power; war with Ukraine fought mostly on Ukrainian soil with cross-border strikes into Russia (3 not 4); North Korean troops deployed 2024-25; V-Dem EA with EIU <3, so autocracy."
+  },
+  "RWA": {
+   "regime": "autocracy",
+   "orientation": "centre",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.2,
+   "resources": [
+    "tin_tantalum_tungsten"
+   ],
+   "chokepoint": null,
+   "next_election": "2029-07",
+   "align_us": 25,
+   "align_cn": 25,
+   "align_ru": 0,
+   "note": "Backs M23 in DR Congo per UN experts (denied), also deployed in Mozambique and CAR; Kagame 99% in 2024 so autocracy; US-brokered accords Dec 2025."
+  },
+  "SDS": {
+   "regime": "autocracy",
+   "orientation": "left",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "UGA",
+     "level": 2,
+     "kind": "Ugandan army deployment protecting Kiir government (2025)"
+    }
+   ],
+   "foreign_forces": [
+    "UGA"
+   ],
+   "conflict": 3,
+   "nuclear": false,
+   "milex_bn": 0.5,
+   "resources": [
+    "oil"
+   ],
+   "chokepoint": null,
+   "next_election": "2026-12",
+   "align_us": -15,
+   "align_cn": 30,
+   "align_ru": 10,
+   "note": "Machar detained and on trial; renewed fighting 2025; oil exports via Sudan disrupted; UNMISS present; election date often postponed."
+  },
+  "LCA": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 0,
+   "treaty_ru": 1,
+   "trade_us": 40,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2030-12",
+   "align_us": 35,
+   "align_cn": -15,
+   "align_ru": -10,
+   "note": "Recognises Taiwan; SLP re-elected Dec 2025."
+  },
+  "WSM": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 10,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2030-08",
+   "align_us": 30,
+   "align_cn": 25,
+   "align_ru": -5,
+   "note": "FAST back in power after Aug 2025 snap election."
+  },
+  "SMR": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 5,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2029-06",
+   "align_us": 30,
+   "align_cn": 5,
+   "align_ru": -25,
+   "note": "Follows EU line on Russia sanctions."
+  },
+  "SAU": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "GCC",
+    "OPEC"
+   ],
+   "treaty_us": 2,
+   "treaty_cn": 2,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 20,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA",
+    "PAK"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 80.3,
+   "resources": [
+    "oil"
+   ],
+   "chokepoint": null,
+   "next_election": null,
+   "align_us": 60,
+   "align_cn": 35,
+   "align_ru": 20,
+   "note": "US major non-NATO ally and strategic defence agreement Nov 2025; Pakistan mutual defence pact Sep 2025; invited to BRICS but never confirmed, so not listed."
+  },
+  "SEN": {
+   "regime": "hybrid",
+   "orientation": "left",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 10,
+   "trade_ru": 5,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.6,
+   "resources": [
+    "oil",
+    "gas",
+    "lng",
+    "fisheries"
+   ],
+   "chokepoint": null,
+   "next_election": "2029-03",
+   "align_us": 15,
+   "align_cn": 30,
+   "align_ru": 10,
+   "note": "French forces left Jul 2025; EIU hybrid despite 2024 democratic alternation; debt crisis."
+  },
+  "SRB": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 2,
+   "treaty_ru": 2,
+   "trade_us": 0,
+   "trade_cn": 10,
+   "trade_ru": 5,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 2.0,
+   "resources": [
+    "copper"
+   ],
+   "chokepoint": null,
+   "next_election": "2027-04",
+   "align_us": 10,
+   "align_cn": 55,
+   "align_ru": 35,
+   "note": "Mass protests since Nov 2024; buys Chinese arms; US sanctions on Russian-owned NIS refinery Oct 2025; V-Dem electoral autocracy."
+  },
+  "SYC": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.03,
+   "resources": [
+    "fisheries"
+   ],
+   "chokepoint": null,
+   "next_election": "2030-10",
+   "align_us": 20,
+   "align_cn": 25,
+   "align_ru": 0,
+   "note": "Herminie (United Seychelles) won Oct 2025."
+  },
+  "SLE": {
+   "regime": "hybrid",
+   "orientation": "left",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 30,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.05,
+   "resources": [
+    "diamonds"
+   ],
+   "chokepoint": null,
+   "next_election": "2028-06",
+   "align_us": 20,
+   "align_cn": 35,
+   "align_ru": 5,
+   "note": "EIU hybrid."
+  },
+  "SGP": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [
+    "ASEAN"
+   ],
+   "treaty_us": 2,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 10,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 13.0,
+   "resources": [
+    "semiconductors"
+   ],
+   "chokepoint": "malacca",
+   "next_election": "2030-05",
+   "align_us": 45,
+   "align_cn": 30,
+   "align_ru": -10,
+   "note": "V-Dem electoral autocracy vs EIU flawed democracy (rule gives hybrid); US logistics hub; on Russia's 'unfriendly' list."
+  },
+  "SVK": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 2.9,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-09",
+   "align_us": 25,
+   "align_cn": 25,
+   "align_ru": -5,
+   "note": "Fico courts Moscow and Beijing (attended both 2025 parades) but stays inside EU and NATO policy; Russian oil/gas imports about 2% of trade."
+  },
+  "SVN": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 0,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 1.2,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-03",
+   "align_us": 30,
+   "align_cn": 5,
+   "align_ru": -45,
+   "note": "Parliamentary election due spring 2026."
+  },
+  "SLB": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 2,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 40,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "CHN",
+     "level": 1,
+     "kind": "police support under 2022 security agreement"
+    }
+   ],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [
+    "fisheries"
+   ],
+   "chokepoint": null,
+   "next_election": "2028-04",
+   "align_us": 10,
+   "align_cn": 55,
+   "align_ru": 0,
+   "note": "Security pact with China 2022; logs mostly exported to China."
+  },
+  "SOM": {
+   "regime": "hybrid",
+   "orientation": "centre",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "TUR",
+     "level": 2,
+     "kind": "training, drones, defence and maritime agreements"
+    },
+    {
+     "patron": "USA",
+     "level": 1,
+     "kind": "airstrikes and special-forces training"
+    }
+   ],
+   "foreign_forces": [
+    "TUR",
+    "USA",
+    "ETH",
+    "UGA"
+   ],
+   "conflict": 3,
+   "nuclear": false,
+   "milex_bn": 0.2,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-05",
+   "align_us": 15,
+   "align_cn": 25,
+   "align_ru": 0,
+   "note": "Al-Shabaab insurgency; AU mission AUSSOM; mandate ends May 2026 amid dispute over direct elections; rejects Israel's Somaliland recognition; US travel ban and rhetoric cooled ties."
+  },
+  "SOL": {
+   "regime": "hybrid",
+   "orientation": "centre",
+   "memberships": [],
+   "treaty_us": 0,
+   "treaty_cn": 0,
+   "treaty_ru": 0,
+   "trade_us": 0,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "ARE",
+     "level": 1,
+     "kind": "Berbera port and airfield"
+    },
+    {
+     "patron": "ETH",
+     "level": 1,
+     "kind": "2024 port-access MoU"
+    }
+   ],
+   "foreign_forces": [],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 0.1,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": null,
+   "align_us": 40,
+   "align_cn": -40,
+   "align_ru": -10,
+   "note": "Self-declared state; Israel recognised it 26 Dec 2025; Taiwan ties; US considering recognition; parliamentary poll due but not scheduled; SSC-Khatumo conflict in east."
+  },
+  "ZAF": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [
+    "AU",
+    "BRICS"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 2,
+   "treaty_ru": 1,
+   "trade_us": 10,
+   "trade_cn": 20,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 2.8,
+   "resources": [
+    "platinum",
+    "manganese",
+    "gold",
+    "coal",
+    "iron_ore",
+    "diamonds"
+   ],
+   "chokepoint": null,
+   "next_election": "2029-05",
+   "align_us": -20,
+   "align_cn": 45,
+   "align_ru": 35,
+   "note": "US boycotted Johannesburg G20 Nov 2025 and plans to exclude SA from 2026 G20; ICJ genocide case vs Israel; ANC-led coalition."
+  },
+  "KOR": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 15,
+   "trade_cn": 20,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 47.6,
+   "resources": [
+    "semiconductors"
+   ],
+   "chokepoint": null,
+   "next_election": "2028-04",
+   "align_us": 60,
+   "align_cn": -5,
+   "align_ru": -35,
+   "note": "Lee Jae-myung since Jun 2025; tariff/investment deal with US Oct-Nov 2025; pragmatic towards China."
+  },
+  "ESP": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 5,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 24.6,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-08",
+   "align_us": 25,
+   "align_cn": 10,
+   "align_ru": -50,
+   "note": "Rejected NATO 5% target, drawing Trump threats; Sánchez courts China; recognised Palestine 2024."
+  },
+  "LKA": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 10,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 1.3,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2029-09",
+   "align_us": 20,
+   "align_cn": 35,
+   "align_ru": 15,
+   "note": "NPP government since 2024; IMF programme; balances India and China."
+  },
+  "KNA": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 0,
+   "treaty_ru": 1,
+   "trade_us": 40,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-08",
+   "align_us": 35,
+   "align_cn": -15,
+   "align_ru": -10,
+   "note": "Recognises Taiwan."
+  },
+  "VCT": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 0,
+   "treaty_ru": 1,
+   "trade_us": 35,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2030-11",
+   "align_us": 40,
+   "align_cn": -15,
+   "align_ru": -10,
+   "note": "NDP (Friday) ousted Gonsalves Nov 2025; recognises Taiwan."
+  },
+  "SDN": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 0,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 15,
+   "trade_ru": 5,
+   "foreign_backing": [
+    {
+     "patron": "EGY",
+     "level": 1,
+     "kind": "support to army-led government"
+    },
+    {
+     "patron": "TUR",
+     "level": 1,
+     "kind": "drones to army"
+    },
+    {
+     "patron": "IRN",
+     "level": 1,
+     "kind": "drones to army (reported)"
+    },
+    {
+     "patron": "ARE",
+     "level": 2,
+     "kind": "group: Rapid Support Forces (reported; UAE denies)"
+    }
+   ],
+   "foreign_forces": [],
+   "conflict": 4,
+   "nuclear": false,
+   "milex_bn": 2.0,
+   "resources": [
+    "gold"
+   ],
+   "chokepoint": null,
+   "next_election": null,
+   "align_us": -10,
+   "align_cn": 20,
+   "align_ru": 30,
+   "note": "Values for the army-led Port Sudan government; RSF took El Fasher Oct 2025 and holds Darfur; US sanctioned Burhan Jan 2025; AU-suspended; milex a guess."
+  },
+  "SUR": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 15,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.05,
+   "resources": [
+    "gold",
+    "oil"
+   ],
+   "chokepoint": null,
+   "next_election": "2030-05",
+   "align_us": 25,
+   "align_cn": 20,
+   "align_ru": 0,
+   "note": "Simons (NDP) president since Jul 2025; offshore oil coming."
+  },
+  "SWE": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "NATO",
+    "EU"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 5,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 12.0,
+   "resources": [
+    "iron_ore"
+   ],
+   "chokepoint": null,
+   "next_election": "2026-09",
+   "align_us": 50,
+   "align_cn": -25,
+   "align_ru": -80,
+   "note": "NATO since 2024."
+  },
+  "CHE": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 10,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 6.6,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-10",
+   "align_us": 25,
+   "align_cn": 10,
+   "align_ru": -40,
+   "note": "Neutral; adopted EU sanctions; US tariff cut from 39% to 15% Nov 2025."
+  },
+  "SYR": {
+   "regime": "autocracy",
+   "orientation": "right",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "TUR",
+     "level": 2,
+     "kind": "training and security support to transitional government"
+    },
+    {
+     "patron": "USA",
+     "level": 1,
+     "kind": "group: SDF (Kurdish-led) in northeast"
+    },
+    {
+     "patron": "ISR",
+     "level": 1,
+     "kind": "group: Druze factions in Sweida"
+    }
+   ],
+   "foreign_forces": [
+    "USA",
+    "TUR",
+    "ISR",
+    "RUS"
+   ],
+   "conflict": 2,
+   "nuclear": false,
+   "milex_bn": 1.0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": null,
+   "align_us": 35,
+   "align_cn": -15,
+   "align_ru": 0,
+   "note": "Transitional al-Sharaa government: White House visit and anti-ISIS coalition Nov 2025, Caesar Act repealed Dec 2025; Russia keeps reduced presence at Hmeimim/Tartus; Israel occupies buffer zone; sectarian violence 2025."
+  },
+  "STP": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-07",
+   "align_us": 15,
+   "align_cn": 30,
+   "align_ru": 10,
+   "note": "Presidential and legislative polls due 2026."
+  },
+  "TWN": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 2,
+   "treaty_cn": 0,
+   "treaty_ru": 0,
+   "trade_us": 20,
+   "trade_cn": 25,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "USA",
+     "level": 1,
+     "kind": "arms sales under Taiwan Relations Act; training"
+    }
+   ],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 16.5,
+   "resources": [
+    "semiconductors"
+   ],
+   "chokepoint": "taiwan_strait",
+   "next_election": "2028-01",
+   "align_us": 70,
+   "align_cn": -70,
+   "align_ru": -45,
+   "note": "Recognised by 12 states; small US training presence (reported, ~hundreds); trade_cn includes Hong Kong; US share rose sharply in 2025."
+  },
+  "TJK": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "CSTO",
+    "SCO",
+    "CIS"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 2,
+   "treaty_ru": 3,
+   "trade_us": 0,
+   "trade_cn": 20,
+   "trade_ru": 25,
+   "foreign_backing": [
+    {
+     "patron": "RUS",
+     "level": 2,
+     "kind": "201st military base; remittance dependence"
+    }
+   ],
+   "foreign_forces": [
+    "RUS",
+    "CHN"
+   ],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 0.3,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-10",
+   "align_us": 5,
+   "align_cn": 45,
+   "align_ru": 55,
+   "note": "Chinese security outpost near Afghan border; cross-border incidents from Afghanistan 2025."
+  },
+  "TZA": {
+   "regime": "hybrid",
+   "orientation": "left",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 2,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 20,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 1.0,
+   "resources": [
+    "gold"
+   ],
+   "chokepoint": null,
+   "next_election": "2030-10",
+   "align_us": 5,
+   "align_cn": 45,
+   "align_ru": 15,
+   "note": "Samia declared winner with 98% Oct 2025 after main opposition excluded; deadly crackdown on protests (borderline autocracy)."
+  },
+  "THA": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [
+    "ASEAN"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 2,
+   "treaty_ru": 1,
+   "trade_us": 10,
+   "trade_cn": 20,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 2,
+   "nuclear": false,
+   "milex_bn": 5.8,
+   "resources": [
+    "grain"
+   ],
+   "chokepoint": null,
+   "next_election": "2026-02",
+   "align_us": 30,
+   "align_cn": 40,
+   "align_ru": 20,
+   "note": "Border war with Cambodia Jul and Dec 2025 (ceasefire 27 Dec); house dissolved 12 Dec, election 8 Feb 2026; US treaty ally; V-Dem EA vs EIU flawed democracy."
+  },
+  "TLS": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "ASEAN"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.05,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-03",
+   "align_us": 25,
+   "align_cn": 30,
+   "align_ru": 0,
+   "note": "Joined ASEAN Oct 2025."
+  },
+  "TGO": {
+   "regime": "autocracy",
+   "orientation": "right",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 20,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 0.3,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2030-04",
+   "align_us": 15,
+   "align_cn": 35,
+   "align_ru": 25,
+   "note": "Gnassingbé became President of the Council of Ministers (no term limit) 2025; courts Russia and AES; jihadist attacks in north."
+  },
+  "TON": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 10,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2029-11",
+   "align_us": 30,
+   "align_cn": 30,
+   "align_ru": 0,
+   "note": "Large Chinese debt; Nov 2025 election."
+  },
+  "TTO": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 35,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.5,
+   "resources": [
+    "lng",
+    "gas",
+    "oil"
+   ],
+   "chokepoint": null,
+   "next_election": "2030-04",
+   "align_us": 55,
+   "align_cn": 5,
+   "align_ru": -15,
+   "note": "Persad-Bissessar backs US pressure on Venezuela; hosted US radar and exercises late 2025."
+  },
+  "TUN": {
+   "regime": "hybrid",
+   "orientation": "none",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 2,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 5,
+   "trade_ru": 5,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 1.2,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2027-12",
+   "align_us": 0,
+   "align_cn": 30,
+   "align_ru": 15,
+   "note": "Saied rules largely by decree since 2021; US MNNA status dormant; EU migration deal."
+  },
+  "TUR": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [
+    "NATO"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 10,
+   "trade_ru": 10,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 25.0,
+   "resources": [],
+   "chokepoint": "bosporus",
+   "next_election": "2028-05",
+   "align_us": 25,
+   "align_cn": 10,
+   "align_ru": 10,
+   "note": "NATO member hedging with Russia (energy, no sanctions); key backer of Syria's new government; PKK disarmament process 2025; İmamoğlu jailed."
+  },
+  "TKM": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 2,
+   "treaty_ru": 2,
+   "trade_us": 0,
+   "trade_cn": 55,
+   "trade_ru": 10,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.7,
+   "resources": [
+    "gas"
+   ],
+   "chokepoint": null,
+   "next_election": "2028-03",
+   "align_us": 5,
+   "align_cn": 45,
+   "align_ru": 30,
+   "note": "Permanent neutrality; CIS associate (not full) member so not listed; gas mostly to China; milex a guess."
+  },
+  "TUV": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 0,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "AUS",
+     "level": 1,
+     "kind": "Falepili Union treaty: Australian security guarantee"
+    }
+   ],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [
+    "fisheries"
+   ],
+   "chokepoint": null,
+   "next_election": "2028-01",
+   "align_us": 40,
+   "align_cn": -30,
+   "align_ru": -10,
+   "note": "Recognises Taiwan."
+  },
+  "UGA": {
+   "regime": "hybrid",
+   "orientation": "centre",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 1.0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2026-01",
+   "align_us": 15,
+   "align_cn": 35,
+   "align_ru": 25,
+   "note": "Museveni seeks 7th term 15 Jan 2026; troops in DR Congo, South Sudan and Somalia."
+  },
+  "UKR": {
+   "regime": "hybrid",
+   "orientation": "centre",
+   "memberships": [],
+   "treaty_us": 2,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 5,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "USA",
+     "level": 1,
+     "kind": "intelligence and weapons, now mostly European-funded (PURL); minerals deal"
+    },
+    {
+     "patron": "DEU",
+     "level": 1,
+     "kind": "largest European military donor"
+    },
+    {
+     "patron": "GBR",
+     "level": 1,
+     "kind": "military aid and training"
+    },
+    {
+     "patron": "FRA",
+     "level": 1,
+     "kind": "military aid"
+    }
+   ],
+   "foreign_forces": [
+    "RUS"
+   ],
+   "conflict": 4,
+   "nuclear": false,
+   "milex_bn": 64.7,
+   "resources": [
+    "grain",
+    "iron_ore"
+   ],
+   "chokepoint": null,
+   "next_election": null,
+   "align_us": 45,
+   "align_cn": -25,
+   "align_ru": -100,
+   "note": "Interstate war, Russia occupies about a fifth; elections suspended under martial law (EIU hybrid); EU institutions also major financiers (no country code); US peace-plan talks Nov-Dec 2025."
+  },
+  "ARE": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "GCC",
+    "OPEC",
+    "BRICS"
+   ],
+   "treaty_us": 2,
+   "treaty_cn": 2,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA",
+    "FRA"
+   ],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 24.0,
+   "resources": [
+    "oil",
+    "gas"
+   ],
+   "chokepoint": "hormuz",
+   "next_election": null,
+   "align_us": 60,
+   "align_cn": 40,
+   "align_ru": 30,
+   "note": "US Major Defense Partner; BRICS member since 2024; pulled last forces from Yemen end-Dec 2025 after Saudi rift over STC; accused of arming RSF (denies); milex estimated."
+  },
+  "GBR": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [
+    "NATO",
+    "AUKUS"
+   ],
+   "treaty_us": 3,
+   "treaty_cn": 1,
+   "treaty_ru": 0,
+   "trade_us": 15,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [
+    "USA"
+   ],
+   "conflict": 0,
+   "nuclear": true,
+   "milex_bn": 81.8,
+   "resources": [
+    "oil",
+    "gas"
+   ],
+   "chokepoint": null,
+   "next_election": "2029-07",
+   "align_us": 65,
+   "align_cn": -20,
+   "align_ru": -75,
+   "note": ""
+  },
+  "USA": {
+   "regime": "democracy",
+   "orientation": "right",
+   "memberships": [
+    "NATO",
+    "QUAD",
+    "AUKUS"
+   ],
+   "treaty_us": 0,
+   "treaty_cn": 0,
+   "treaty_ru": 0,
+   "trade_us": 0,
+   "trade_cn": 10,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": true,
+   "milex_bn": 997,
+   "resources": [
+    "oil",
+    "gas",
+    "lng",
+    "coal",
+    "gold",
+    "copper",
+    "rare_earths",
+    "grain",
+    "soy",
+    "semiconductors"
+   ],
+   "chokepoint": null,
+   "next_election": "2026-11",
+   "align_us": 100,
+   "align_cn": -40,
+   "align_ru": -30,
+   "note": "Playable power; next national vote is the Nov 2026 midterms; tariff-driven trade policy, Busan truce with China, peace push and oil sanctions on Russia."
+  },
+  "URY": {
+   "regime": "democracy",
+   "orientation": "left",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 10,
+   "trade_cn": 20,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 1.2,
+   "resources": [
+    "soy"
+   ],
+   "chokepoint": null,
+   "next_election": "2029-10",
+   "align_us": 20,
+   "align_cn": 25,
+   "align_ru": -10,
+   "note": "Orsi (Frente Amplio) since Mar 2025."
+  },
+  "UZB": {
+   "regime": "autocracy",
+   "orientation": "centre",
+   "memberships": [
+    "SCO",
+    "CIS"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 2,
+   "treaty_ru": 2,
+   "trade_us": 0,
+   "trade_cn": 20,
+   "trade_ru": 15,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 2.0,
+   "resources": [
+    "gold",
+    "uranium",
+    "gas"
+   ],
+   "chokepoint": null,
+   "next_election": "2029-10",
+   "align_us": 30,
+   "align_cn": 40,
+   "align_ru": 35,
+   "note": "Reforming but non-competitive politics (EA, EIU <3); BRICS partner; US deals at C5+1 Nov 2025; 2005 Russia allied-relations treaty counted as 2."
+  },
+  "VUT": {
+   "regime": "democracy",
+   "orientation": "centre",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2029-01",
+   "align_us": 15,
+   "align_cn": 40,
+   "align_ru": 0,
+   "note": "Chinese-built infrastructure; Nakamal security deal with Australia stalled 2025."
+  },
+  "VAT": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 0,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 0,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": null,
+   "align_us": 25,
+   "align_cn": -10,
+   "align_ru": -5,
+   "note": "Elective absolute monarchy; US-born Pope Leo XIV since May 2025; recognises Taiwan."
+  },
+  "VEN": {
+   "regime": "autocracy",
+   "orientation": "left",
+   "memberships": [
+    "OPEC"
+   ],
+   "treaty_us": 0,
+   "treaty_cn": 2,
+   "treaty_ru": 2,
+   "trade_us": 20,
+   "trade_cn": 25,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "RUS",
+     "level": 1,
+     "kind": "arms and advisers; strategic partnership treaty in force Oct 2025"
+    },
+    {
+     "patron": "CHN",
+     "level": 1,
+     "kind": "oil-for-loans, diplomatic support"
+    },
+    {
+     "patron": "CUB",
+     "level": 1,
+     "kind": "intelligence and security advisers"
+    }
+   ],
+   "foreign_forces": [],
+   "conflict": 2,
+   "nuclear": false,
+   "milex_bn": 1.0,
+   "resources": [
+    "oil",
+    "gold"
+   ],
+   "chokepoint": null,
+   "next_election": null,
+   "align_us": -90,
+   "align_cn": 50,
+   "align_ru": 60,
+   "note": "US naval build-up, boat strikes since Sep 2025 and tanker blockade from 16 Dec 2025 (conflict 2 = armed confrontation); Maduro's 2024 re-election disputed; next presidential due 2030, no date; trade shares uncertain."
+  },
+  "VNM": {
+   "regime": "autocracy",
+   "orientation": "left",
+   "memberships": [
+    "ASEAN"
+   ],
+   "treaty_us": 2,
+   "treaty_cn": 2,
+   "treaty_ru": 2,
+   "trade_us": 15,
+   "trade_cn": 25,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 7.0,
+   "resources": [
+    "grain",
+    "fisheries"
+   ],
+   "chokepoint": null,
+   "next_election": "2026-03",
+   "align_us": 20,
+   "align_cn": 25,
+   "align_ru": 40,
+   "note": "'Bamboo diplomacy'; South China Sea disputes with China but close party ties; US tariff deal Oct 2025; milex estimated."
+  },
+  "SAH": {
+   "regime": "autocracy",
+   "orientation": "left",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 0,
+   "treaty_cn": 0,
+   "treaty_ru": 0,
+   "trade_us": 0,
+   "trade_cn": 0,
+   "trade_ru": 0,
+   "foreign_backing": [
+    {
+     "patron": "DZA",
+     "level": 3,
+     "kind": "group: Polisario Front/SADR (Tindouf camps, arms, funding)"
+    }
+   ],
+   "foreign_forces": [
+    "MAR"
+   ],
+   "conflict": 1,
+   "nuclear": false,
+   "milex_bn": 0,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": null,
+   "align_us": -45,
+   "align_cn": 5,
+   "align_ru": 10,
+   "note": "Values for the Polisario/SADR (AU member); Morocco controls about 80% of the territory; UNSC endorsed Moroccan autonomy plan Oct 2025; low-level fighting since 2020."
+  },
+  "YEM": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 15,
+   "trade_ru": 5,
+   "foreign_backing": [
+    {
+     "patron": "SAU",
+     "level": 3,
+     "kind": "financing and coalition support to Presidential Leadership Council"
+    },
+    {
+     "patron": "IRN",
+     "level": 2,
+     "kind": "group: Houthis (Ansar Allah)"
+    },
+    {
+     "patron": "ARE",
+     "level": 2,
+     "kind": "group: Southern Transitional Council"
+    }
+   ],
+   "foreign_forces": [
+    "SAU"
+   ],
+   "conflict": 4,
+   "nuclear": false,
+   "milex_bn": 1.0,
+   "resources": [],
+   "chokepoint": "bab_el_mandeb",
+   "next_election": null,
+   "align_us": 30,
+   "align_cn": 5,
+   "align_ru": 0,
+   "note": "Values for the recognised PLC; Houthis hold the north; STC seized Hadramawt/Mahra Dec 2025 and UAE was withdrawing its forces on 1 Jan after a Saudi ultimatum; Houthi Red Sea attacks paused since Gaza ceasefire."
+  },
+  "ZMB": {
+   "regime": "hybrid",
+   "orientation": "right",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 1,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 20,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.4,
+   "resources": [
+    "copper",
+    "cobalt"
+   ],
+   "chokepoint": null,
+   "next_election": "2026-08",
+   "align_us": 30,
+   "align_cn": 35,
+   "align_ru": 5,
+   "note": "Lobito corridor; Chinese debt restructured 2024; EIU hybrid; election 13 Aug 2026."
+  },
+  "ZWE": {
+   "regime": "hybrid",
+   "orientation": "left",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 2,
+   "treaty_ru": 1,
+   "trade_us": 0,
+   "trade_cn": 15,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.4,
+   "resources": [
+    "lithium",
+    "platinum",
+    "gold",
+    "diamonds"
+   ],
+   "chokepoint": null,
+   "next_election": "2028-08",
+   "align_us": -15,
+   "align_cn": 55,
+   "align_ru": 40,
+   "note": "ZANU-PF pushing to extend Mnangagwa's term to 2030; US sanctions programme ended 2024 but ZDERA remains."
+  },
+  "SWZ": {
+   "regime": "autocracy",
+   "orientation": "none",
+   "memberships": [
+    "AU"
+   ],
+   "treaty_us": 1,
+   "treaty_cn": 0,
+   "treaty_ru": 1,
+   "trade_us": 5,
+   "trade_cn": 5,
+   "trade_ru": 0,
+   "foreign_backing": [],
+   "foreign_forces": [],
+   "conflict": 0,
+   "nuclear": false,
+   "milex_bn": 0.1,
+   "resources": [],
+   "chokepoint": null,
+   "next_election": "2028-09",
+   "align_us": 40,
+   "align_cn": -40,
+   "align_ru": -10,
+   "note": "Absolute monarchy; recognises Taiwan; accepted US third-country deportees 2025."
+  }
+ }
+}

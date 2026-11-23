@@ -1,0 +1,6 @@
+# Build output and Godot cache
+build/
+game/.godot/
+__pycache__/
+*.pyc
+*.tmp

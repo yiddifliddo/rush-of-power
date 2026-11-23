@@ -1,0 +1,8 @@
+World Bank Open Data - World Development Indicators
+GDP (current US$, NY.GDP.MKTP.CD) and population (SP.POP.TOTL), latest available year
+(GDP mostly 2023, population 2025), via the github.com/datasets 'gdp' and 'population' packages.
+
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://datacatalog.worldbank.org/public-licenses#cc-by
+Attribution: The World Bank: World Development Indicators. Values are used unchanged as
+starting GDP and population for 1 January 2026; the game then simulates their growth.

@@ -1,0 +1,19 @@
+{
+  "as_of": "2026-01-01",
+  "note": "Regional powers' own capabilities for Rush of Power v0.2.8. Levels 0-3 on 1 January 2026, and the ceiling ('max') each can reach during the decade by itself. Drones add government strength; cyber makes foreign covert operations in the country more likely to be exposed. Compiled from public reporting; levels are game judgements, not official rankings.",
+  "countries": {
+    "TUR": {"drones": 3, "drones_max": 3, "cyber": 1, "cyber_max": 2, "evidence": "Bayraktar TB2 and Akinci armed drones, exported widely since 2020."},
+    "IRN": {"drones": 3, "drones_max": 3, "cyber": 2, "cyber_max": 3, "evidence": "Shahed one-way attack drones, supplied to Russia for use in Ukraine; IRGC-linked hacking groups."},
+    "ISR": {"drones": 3, "drones_max": 3, "cyber": 3, "cyber_max": 3, "evidence": "Advanced drone fleet and world-leading military cyber units."},
+    "UKR": {"drones": 3, "drones_max": 3, "cyber": 2, "cyber_max": 2, "evidence": "Mass-produced attack drones since 2022, used against targets deep inside Russia."},
+    "PRK": {"drones": 1, "drones_max": 2, "cyber": 2, "cyber_max": 3, "evidence": "Tight internal security; reported Russian help with drones. (Its crypto theft is modelled separately.)"},
+    "IND": {"drones": 1, "drones_max": 3, "cyber": 1, "cyber_max": 2, "evidence": "A fast-growing domestic drone industry and national cyber agencies."},
+    "PAK": {"drones": 1, "drones_max": 2, "cyber": 1, "cyber_max": 1, "evidence": "Imported Turkish and Chinese armed drones."},
+    "SAU": {"drones": 1, "drones_max": 2, "cyber": 1, "cyber_max": 2, "evidence": "2023 deal to build Turkish Akinci drones locally."},
+    "ARE": {"drones": 2, "drones_max": 2, "cyber": 2, "cyber_max": 3, "evidence": "State defence group EDGE, Chinese Wing Loong drones, a large cyber-security sector."},
+    "KOR": {"drones": 2, "drones_max": 2, "cyber": 2, "cyber_max": 3, "evidence": "Advanced drone and cyber forces, under constant North Korean hacking."},
+    "JPN": {"drones": 1, "drones_max": 2, "cyber": 1, "cyber_max": 2, "evidence": "Active cyber defence law passed in 2025; expanding military drone use."},
+    "AZE": {"drones": 2, "drones_max": 2, "cyber": 1, "cyber_max": 1, "evidence": "Turkish and Israeli drones were decisive in the 2020 Karabakh war."},
+    "TWN": {"drones": 1, "drones_max": 3, "cyber": 2, "cyber_max": 2, "evidence": "A national drone programme to deter invasion; constant cyber pressure."}
+  }
+}
